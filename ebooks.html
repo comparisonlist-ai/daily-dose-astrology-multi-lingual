@@ -260,7 +260,7 @@
       for (var i = 0; i < 12; i++) {
         var link = (LINKS[L.id] && LINKS[L.id][i]) || "";
         var ready = link !== "";
-        var cover = (ready && COVERS[L.id] && COVERS[L.id][i]) || "";
+        var cover = (COVERS[L.id] && COVERS[L.id][i]) || "";
         html += '<div class="card' + (ready ? ' available' : '') + '">' +
           (cover ? '<img class="cover" src="' + COVER_DIR + cover + '" alt="" onerror="this.remove()">' : '') +
           '<h3>' + L.title(L.names[i]) + '</h3>' +
