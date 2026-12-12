@@ -62,11 +62,6 @@
       gap: 14px;
       margin-bottom: 28px;
     }
-    @media (min-width: 700px) {
-      .tabs { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px; }
-      .hero h1 { font-size: 32px; }
-      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
     .tab {
       background: #fff;
       border: 2px solid var(--border-color);
@@ -114,6 +109,7 @@
       gap: 6px;
     }
     .card.available { border: 2px solid var(--primary); box-shadow: 0 8px 24px rgba(124,58,237,0.12); }
+    .cover { width: 100%; height: auto; display: block; border-radius: 8px; }
     .card h3 { font-size: 16px; }
     .card .en { font-size: 12px; color: var(--accent); font-weight: 500; }
     .price { font-size: 20px; font-weight: 700; margin-top: 4px; }
@@ -155,6 +151,12 @@
     }
     .info h3 { font-size: 15px; color: var(--text-main); margin-bottom: 6px; }
     footer { text-align: center; font-size: 12px; color: var(--text-muted); margin-top: 24px; padding: 0 16px; }
+
+    @media (min-width: 700px) {
+      .tabs { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px; }
+      .hero h1 { font-size: 32px; }
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
   </style>
 </head>
 <body>
@@ -191,17 +193,25 @@
 
   <script>
     /* ================================================================
-       HOW TO ADD AN EBOOK: paste its Razorpay payment link between the
-       quotes. An empty "" automatically shows "Coming soon".
-       Order of signs: Mesh, Brish, Mithun, Karkat, Singha, Kanya,
-       Tula, Brishchik, Dhanu, Makar, Kumbha, Meen.
+       HOW TO ADD AN EBOOK:
+       1. Upload its cover to the cover folder, using the name in COVERS.
+       2. Paste its Razorpay payment link in the same position in LINKS.
+       An empty "" shows "Coming soon".
+       Order: Mesh, Vrishabh, Mithun, Kark, Simha, Kanya,
+       Tula, Vrishchik, Dhanu, Makar, Kumbh, Meen.
        "#" shows a Buy button that does nothing until you replace it.
        ================================================================ */
     var LINKS = {
-      bn: ["#", "", "", "", "", "", "", "", "", "", "", ""],
+      bn: ["#", "#", "#", "", "", "", "", "", "", "", "", ""],
       hi: ["", "", "", "", "", "", "", "", "", "", "", ""],
       en: ["", "", "", "", "", "", "", "", "", "", "", ""],
       or: ["", "", "", "", "", "", "", "", "", "", "", ""]
+    };
+
+    var COVER_DIR = "/12-ebook-bangla-cover-images/";
+    var COVERS = {
+      bn: ["mesh-bn.jpg","vrishabh-bn.jpg","mithun-bn.jpg","kark-bn.jpg","simha-bn.jpg","kanya-bn.jpg",
+           "tula-bn.jpg","vrishchik-bn.jpg","dhanu-bn.jpg","makar-bn.jpg","kumbh-bn.jpg","meen-bn.jpg"]
     };
 
     var EN_NAMES = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
@@ -250,7 +260,9 @@
       for (var i = 0; i < 12; i++) {
         var link = (LINKS[L.id] && LINKS[L.id][i]) || "";
         var ready = link !== "";
+        var cover = (ready && COVERS[L.id] && COVERS[L.id][i]) || "";
         html += '<div class="card' + (ready ? ' available' : '') + '">' +
+          (cover ? '<img class="cover" src="' + COVER_DIR + cover + '" alt="" onerror="this.remove()">' : '') +
           '<h3>' + L.title(L.names[i]) + '</h3>' +
           '<span class="en">' + EN_NAMES[i] + '</span>' +
           '<div class="price">₹99 <small>' + L.once + '</small></div>' +
