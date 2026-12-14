@@ -262,6 +262,50 @@
   </script>
 
   <script src="/script.js"></script>
+
+<style>
+  .rashi-card[data-sign] {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .rashi-card[data-sign]::after {
+    content: attr(data-sign);
+    position: absolute;
+    right: -6px;
+    bottom: -18px;
+    font-size: 120px;
+    line-height: 1;
+    font-family: 'Noto Sans Symbols', 'Segoe UI Symbol', sans-serif;
+    color: #7c3aed;
+    opacity: 0.09;
+    z-index: -1;
+    pointer-events: none;
+  }
+</style>
+
+<script>
+  (function () {
+    var signs = [
+      ['♈', /aries|मेष|মেষ/i], ['♉', /taurus|वृषभ|বৃষ/i],
+      ['♊', /gemini|मिथुन|মিথুন/i], ['♋', /cancer|कर्क|কর্কট/i],
+      ['♌', /\bleo\b|सिंह|সিংহ/i], ['♍', /virgo|कन्या|কন্যা/i],
+      ['♎', /libra|तुला|তুলা/i], ['♏', /scorpio|वृश्चिक|বৃশ্চিক/i],
+      ['♐', /sagittarius|धनु|ধনু/i], ['♑', /capricorn|मकर|মকর/i],
+      ['♒', /aquarius|कुंभ|कुम्भ|কুম্ভ/i], ['♓', /pisces|मीन|মীন/i]
+    ];
+    var box = document.getElementById('result-container');
+    function decorate() {
+      box.querySelectorAll('.rashi-card:not([data-sign])').forEach(function (card) {
+        var title = (card.querySelector('.card-title') || card).textContent;
+        var match = signs.find(function (s) { return s[1].test(title); });
+        if (match) card.setAttribute('data-sign', match[0] + '\uFE0E');
+      });
+    }
+    new MutationObserver(decorate).observe(box, { childList: true, subtree: true });
+    decorate();
+  })();
+</script>
   <script src="/extras.js"></script>
 </body>
 </html>
