@@ -37,19 +37,18 @@
 
     /* Hero */
     .hero {
-
-      .hero-logo {
-  width: 72px;
-  height: 72px;
-  border-radius: 18px;
-  margin: 0 auto 12px;
-  display: block;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-}
       background: var(--bg-gradient);
       color: #ffffff;
       padding: 40px 20px 60px;
       text-align: center;
+    }
+    .hero-logo {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      margin: 0 auto 12px;
+      display: block;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
     }
     .hero-content { max-width: 800px; margin: 0 auto; }
     .hero h1 {
@@ -84,26 +83,6 @@
       padding: 0 16px;
       position: relative;
       z-index: 10;
-    }
-
-    /* Search */
-    .search-wrapper { margin-bottom: 20px; }
-    .search-wrapper input {
-      width: 100%;
-      padding: 14px 20px;
-      font-size: 16px; /* 16px stops iOS zoom on focus */
-      font-family: inherit;
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      background: #ffffff;
-      color: var(--text-main);
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-      outline: none;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-    .search-wrapper input:focus {
-      border-color: var(--primary);
-      box-shadow: 0 4px 20px rgba(124, 58, 237, 0.15);
     }
 
     /* Grid: 2 columns on phones, 3 on larger screens */
@@ -223,24 +202,25 @@
 
   <header class="hero">
     <div class="hero-content">
-<img class="hero-logo" src="/icon-512.png" alt="Astroseek logo" width="72" height="72">
-<h1>Astroseek</h1>
-      
+      <img class="hero-logo" src="/icon-512.png" alt="Astroseek logo" width="72" height="72">
+      <h1>Astroseek</h1>
       <p>Daily Rashifal &amp; Planetary Insights</p>
       <div id="loading-date" class="date-badge"></div>
     </div>
 
     <style>
-.card-title{font-size:15px!important;overflow-wrap:normal}
-.card-title span{display:block;margin-left:0!important}
-</style>
+      .card-title{font-size:15px!important;overflow-wrap:normal}
+      .card-title span{display:block;margin-left:0!important}
+    </style>
   </header>
 
   <main class="container">
-    <div class="search-wrapper">
-      <input type="search" id="searchInput" placeholder="Search Rashi (e.g. Aries, मेष)..."
-             aria-label="Search zodiac sign" autocomplete="off" onkeyup="filterHoroscope()" oninput="filterHoroscope()">
+    <!-- Old search box kept hidden so script.js does not break -->
+    <div class="search-wrapper" style="display:none">
+      <input type="search" id="searchInput" aria-label="Search zodiac sign">
     </div>
+
+    <a href="#result-container" style="display:block;margin-bottom:12px;padding:14px;border-radius:12px;background:#d97706;color:#fff;font-weight:700;text-align:center;text-decoration:none">🪔 গ্রহশান্তি · Grahashanti – Tap your Rashi</a>
 
     <a href="/birth-chart.html" style="display:block;margin-bottom:20px;padding:14px;border-radius:12px;background:#7c3aed;color:#fff;font-weight:700;text-align:center;text-decoration:none">🔮 ফ্রি জন্মছক · Free Birth Chart</a>
 
@@ -263,49 +243,49 @@
 
   <script src="/script.js"></script>
 
-<style>
-  .rashi-card[data-sign] {
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-  }
-  .rashi-card[data-sign]::after {
-    content: attr(data-sign);
-    position: absolute;
-    right: -6px;
-    bottom: -18px;
-    font-size: 120px;
-    line-height: 1;
-    font-family: 'Noto Sans Symbols', 'Segoe UI Symbol', sans-serif;
-    color: #7c3aed;
-    opacity: 0.09;
-    z-index: -1;
-    pointer-events: none;
-  }
-</style>
-
-<script>
-  (function () {
-    var signs = [
-      ['♈', /aries|मेष|মেষ/i], ['♉', /taurus|वृषभ|বৃষ/i],
-      ['♊', /gemini|मिथुन|মিথুন/i], ['♋', /cancer|कर्क|কর্কট/i],
-      ['♌', /\bleo\b|सिंह|সিংহ/i], ['♍', /virgo|कन्या|কন্যা/i],
-      ['♎', /libra|तुला|তুলা/i], ['♏', /scorpio|वृश्चिक|বৃশ্চিক/i],
-      ['♐', /sagittarius|धनु|ধনু/i], ['♑', /capricorn|मकर|মকর/i],
-      ['♒', /aquarius|कुंभ|कुम्भ|কুম্ভ/i], ['♓', /pisces|मीन|মীন/i]
-    ];
-    var box = document.getElementById('result-container');
-    function decorate() {
-      box.querySelectorAll('.rashi-card:not([data-sign])').forEach(function (card) {
-        var title = (card.querySelector('.card-title') || card).textContent;
-        var match = signs.find(function (s) { return s[1].test(title); });
-        if (match) card.setAttribute('data-sign', match[0] + '\uFE0E');
-      });
+  <style>
+    .rashi-card[data-sign] {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
     }
-    new MutationObserver(decorate).observe(box, { childList: true, subtree: true });
-    decorate();
-  })();
-</script>
+    .rashi-card[data-sign]::after {
+      content: attr(data-sign);
+      position: absolute;
+      right: -6px;
+      bottom: -18px;
+      font-size: 120px;
+      line-height: 1;
+      font-family: 'Noto Sans Symbols', 'Segoe UI Symbol', sans-serif;
+      color: #7c3aed;
+      opacity: 0.09;
+      z-index: -1;
+      pointer-events: none;
+    }
+  </style>
+
+  <script>
+    (function () {
+      var signs = [
+        ['♈', /aries|मेष|মেষ/i], ['♉', /taurus|वृषभ|বৃষ/i],
+        ['♊', /gemini|मिथुन|মিথুন/i], ['♋', /cancer|कर्क|কর্কট/i],
+        ['♌', /\bleo\b|सिंह|সিংহ/i], ['♍', /virgo|कन्या|কন্যা/i],
+        ['♎', /libra|तुला|তুলা/i], ['♏', /scorpio|वृश्चिक|বৃশ্চিক/i],
+        ['♐', /sagittarius|धनु|ধনু/i], ['♑', /capricorn|मकर|মকর/i],
+        ['♒', /aquarius|कुंभ|कुम्भ|কুম্ভ/i], ['♓', /pisces|मीन|মীন/i]
+      ];
+      var box = document.getElementById('result-container');
+      function decorate() {
+        box.querySelectorAll('.rashi-card:not([data-sign])').forEach(function (card) {
+          var title = (card.querySelector('.card-title') || card).textContent;
+          var match = signs.find(function (s) { return s[1].test(title); });
+          if (match) card.setAttribute('data-sign', match[0] + '\uFE0E');
+        });
+      }
+      new MutationObserver(decorate).observe(box, { childList: true, subtree: true });
+      decorate();
+    })();
+  </script>
   <script src="/extras.js"></script>
 </body>
 </html>
