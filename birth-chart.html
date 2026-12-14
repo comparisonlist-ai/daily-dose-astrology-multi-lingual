@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="bn">
 <head>
@@ -19,6 +18,11 @@ table{width:100%;border-collapse:collapse;margin-top:12px;background:#fff}
 td,th{border:1px solid #e2e8f0;padding:8px;text-align:left}
 #out h2{margin-top:20px;font-size:18px}
 small{display:block;margin-top:12px;color:#64748b}
+.gs-box{border:2px solid #d99a00;border-radius:12px;padding:14px;margin:14px 0;background:#fff8e6;text-align:center}
+.gs-box h3{font-size:18px}
+.gs-box select{margin-top:8px}
+.gs-box a,.gs-box p{display:block;margin-top:8px;padding:12px;border-radius:10px;background:#b3261e;color:#fff;font-weight:700;text-decoration:none}
+.gs-box p{background:#94a3b8}
 </style>
 </head>
 <body>
@@ -26,6 +30,7 @@ small{display:block;margin-top:12px;color:#64748b}
 <main>
 <select id="lang"><option value="bn">বাংলা</option><option value="en">English</option></select>
 <div style="clear:both"></div>
+<div class="gs-box" id="gsTop"></div>
 <label data-t="name"></label><input id="name">
 <label data-t="date"></label><input id="date" type="date">
 <label data-t="time"></label><input id="time" type="time">
@@ -37,6 +42,7 @@ small{display:block;margin-top:12px;color:#64748b}
 </div>
 <button id="go" data-t="go"></button>
 <div id="out" aria-live="polite"></div>
+<div class="gs-box" id="gsResult" hidden></div>
 <small data-t="note"></small>
 </main>
 
@@ -45,10 +51,12 @@ small{display:block;margin-top:12px;color:#64748b}
 const $=id=>document.getElementById(id);
 const T={
 bn:{title:"ফ্রি জন্মছক",name:"নাম",date:"জন্ম তারিখ",time:"জন্ম সময়",place:"জন্মস্থান",other:"অন্য জায়গা",go:"জন্মছক দেখুন",lagna:"লগ্ন",moon:"চন্দ্র রাশি",nak:"নক্ষত্র",pada:"পাদ",planet:"গ্রহ",sign:"রাশি",house:"ভাব",err:"সব ঘর পূরণ করুন।",note:"লাহিড়ী অয়নাংশ (আনুমানিক)। আপনার তথ্য কোথাও পাঠানো বা সংরক্ষণ করা হয় না।",
+ebook:"গ্রহশান্তি ই-বুক",buy:"ই-বুক দেখুন / কিনুন",soon:"শীঘ্রই আসছে",
 signs:"মেষ,বৃষ,মিথুন,কর্কট,সিংহ,কন্যা,তুলা,বৃশ্চিক,ধনু,মকর,কুম্ভ,মীন",
 planets:"রবি,চন্দ্র,মঙ্গল,বুধ,বৃহস্পতি,শুক্র,শনি,রাহু,কেতু",
 naks:"অশ্বিনী,ভরণী,কৃত্তিকা,রোহিণী,মৃগশিরা,আর্দ্রা,পুনর্বসু,পুষ্যা,অশ্লেষা,মঘা,পূর্বফাল্গুনী,উত্তরফাল্গুনী,হস্তা,চিত্রা,স্বাতী,বিশাখা,অনুরাধা,জ্যেষ্ঠা,মূলা,পূর্বাষাঢ়া,উত্তরাষাঢ়া,শ্রবণা,ধনিষ্ঠা,শতভিষা,পূর্বভাদ্রপদ,উত্তরভাদ্রপদ,রেবতী"},
 en:{title:"Free Birth Chart",name:"Name",date:"Birth date",time:"Birth time",place:"Birth place",other:"Other place",go:"Show my chart",lagna:"Ascendant (Lagna)",moon:"Moon sign",nak:"Nakshatra",pada:"Pada",planet:"Planet",sign:"Sign",house:"House",err:"Please fill in all fields.",note:"Lahiri ayanamsa (approximate). Your details are not sent or saved.",
+ebook:"Grahashanti Ebook",buy:"See / Buy Ebook",soon:"Coming soon",
 signs:"Aries,Taurus,Gemini,Cancer,Leo,Virgo,Libra,Scorpio,Sagittarius,Capricorn,Aquarius,Pisces",
 planets:"Sun,Moon,Mars,Mercury,Jupiter,Venus,Saturn,Rahu,Ketu",
 naks:"Ashwini,Bharani,Krittika,Rohini,Mrigashira,Ardra,Punarvasu,Pushya,Ashlesha,Magha,Purva Phalguni,Uttara Phalguni,Hasta,Chitra,Swati,Vishakha,Anuradha,Jyeshtha,Mula,Purva Ashadha,Uttara Ashadha,Shravana,Dhanishta,Shatabhisha,Purva Bhadrapada,Uttara Bhadrapada,Revati"}};
@@ -59,10 +67,34 @@ P.forEach((p,i)=>$("place").add(new Option(p[0],i)));
 $("place").add(new Option("","x"));
 $("place").onchange=()=>$("manual").hidden=$("place").value!=="x";
 
+// EBOOK LINKS: "language-number". 0=Mesh, 1=Vrishabh ... 11=Meen
+const gsLinks={"bn-0":"https://rzp.io/rzp/vab2zZk"};
+const gsLang={bn:"বাংলা",or:"ଓଡ଼ିଆ",hi:"हिन्दी",en:"English"};
+
+// rashi = null means the visitor chooses it
+function gsMake(id,rashi){
+ const t=T[$("lang").value], box=$(id), signs=t.signs.split(",");
+ box.hidden=false;
+ box.innerHTML=`<h3>🪔 ${rashi===null?"":signs[rashi]+" "}${t.ebook}</h3>
+ ${rashi===null?`<select class="r">${signs.map((n,i)=>`<option value="${i}">${n}</option>`).join("")}</select>`:""}
+ <select class="l">${Object.entries(gsLang).map(([k,v])=>`<option value="${k}">${v}</option>`).join("")}</select>
+ <div class="b"></div>`;
+ const lang=box.querySelector(".l");
+ lang.value=$("lang").value;
+ const update=()=>{
+  const r=rashi===null?box.querySelector(".r").value:rashi;
+  const url=gsLinks[lang.value+"-"+r];
+  box.querySelector(".b").innerHTML=url?`<a href="${url}" target="_blank" rel="noopener">${t.buy}</a>`:`<p>${t.soon}</p>`;
+ };
+ box.onchange=update;
+ update();
+}
+
 function setLang(){
  const t=T[$("lang").value];
  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
  $("place").options[P.length].text=t.other;
+ gsMake("gsTop",null);
  if($("out").innerHTML)show();
 }
 $("lang").onchange=setLang;
@@ -72,6 +104,7 @@ const norm=x=>((x%360)+360)%360, R=Math.PI/180;
 
 function show(){
  const t=T[$("lang").value], out=$("out");
+ $("gsResult").hidden=true;
  let la,lo,tz;
  if($("place").value==="x"){
   if(!$("lat").value||!$("lon").value||!$("tz").value){out.textContent=t.err;return}
@@ -105,6 +138,7 @@ function show(){
  <table><tr><th>${t.planet}</th><th>${t.sign}</th><th>°</th><th>${t.house}</th></tr>
  ${lons.map((x,i)=>`<tr><td>${names[i]}</td><td>${signs[s(x)]}</td><td>${deg(x)}</td><td>${(s(x)-s(asc)+12)%12+1}</td></tr>`).join("")}</table>`;
  out.querySelector("h2").textContent=$("name").value;
+ gsMake("gsResult",s(lons[1]));
 }
 setLang();
 </script>
@@ -137,6 +171,6 @@ picker("date",[["Day",range(1,31)],
 picker("time",[["Hour",Array.from({length:24},(_,h)=>[(h%12||12)+(h<12?" AM":" PM"),two(h)])],
  ["Minute",range(0,59)]]);
 </script>
- 
+
 </body>
 </html>
