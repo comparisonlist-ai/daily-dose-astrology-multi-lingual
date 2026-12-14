@@ -1,11 +1,10 @@
-
-
 const AFFILIATE_URL = ''; // paste your birth-chart affiliate link here
+const GRAHASHANTI_URL = '/birth-chart.html'; // page opened by the Graha Shanti button
 const FX = {
-bn:{it:'📲 প্রতিদিনের রাশিফল পেতে অ্যাপটি ইনস্টল করুন',ih:'অথবা ব্রাউজারের উপরের ডানদিকের ⋮ মেনুতে গিয়ে "Install app" বা "Add to Home screen" চাপুন',ii:'ইনস্টল করতে: Share বোতাম → Add to Home Screen',ft:'আপনার রাশি জানুন',tb1:'জন্মতারিখ',tb2:'নাম',nph:'আপনার নাম লিখুন (ইংরেজি অক্ষরে)',go:'রাশি দেখুন',w:'পশ্চিমী সূর্য রাশি',v:'বৈদিক সূর্য রাশি (প্রায়)',nr:'নামের অক্ষর অনুযায়ী রাশি (প্রায়)',moon:'দৈনিক রাশিফল চন্দ্র রাশির উপর নির্ভর করে, যা জানতে জন্মের সময় ও স্থান লাগে।',read:'আজকের রাশিফল পড়ুন',chart:'সম্পূর্ণ জন্মকুণ্ডলী দেখুন →',aff:'এটি একটি অ্যাফিলিয়েট লিংক; এর মাধ্যমে আমরা কমিশন পেতে পারি।',nf:'নামটি চেনা গেল না। জন্মতারিখ দিয়ে চেষ্টা করুন।',dte:'জন্মতারিখ দিন',priv:'গোপনীয়তা নীতি',terms:'শর্তাবলী',disc:'রাশিফল শুধুমাত্র বিনোদন ও সাধারণ তথ্যের জন্য।'},
-or:{it:'📲 ପ୍ରତିଦିନର ରାଶିଫଳ ପାଇଁ ଆପ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ',ih:'କିମ୍ବା ବ୍ରାଉଜରର ଉପର ଡାହାଣ ⋮ ମେନୁକୁ ଯାଇ "Install app" ବା "Add to Home screen" ଦବାନ୍ତୁ',ii:'ଇନଷ୍ଟଲ୍ ପାଇଁ: Share ବଟନ୍ → Add to Home Screen',ft:'ଆପଣଙ୍କ ରାଶି ଜାଣନ୍ତୁ',tb1:'ଜନ୍ମ ତାରିଖ',tb2:'ନାମ',nph:'ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ (ଇଂରାଜୀ ଅକ୍ଷରରେ)',go:'ରାଶି ଦେଖନ୍ତୁ',w:'ପାଶ୍ଚାତ୍ୟ ସୂର୍ଯ୍ୟ ରାଶି',v:'ବୈଦିକ ସୂର୍ଯ୍ୟ ରାଶି (ପ୍ରାୟ)',nr:'ନାମର ଅକ୍ଷର ଅନୁସାରେ ରାଶି (ପ୍ରାୟ)',moon:'ଦୈନିକ ରାଶିଫଳ ଚନ୍ଦ୍ର ରାଶି ଉପରେ ନିର୍ଭର କରେ, ଯାହା ଜାଣିବାକୁ ଜନ୍ମ ସମୟ ଓ ସ୍ଥାନ ଦରକାର।',read:'ଆଜିର ରାଶିଫଳ ପଢ଼ନ୍ତୁ',chart:'ସମ୍ପୂର୍ଣ୍ଣ ଜନ୍ମକୁଣ୍ଡଳୀ ଦେଖନ୍ତୁ →',aff:'ଏହା ଏକ ଆଫିଲିଏଟ୍ ଲିଙ୍କ୍; ଏହା ମାଧ୍ୟମରେ ଆମେ କମିଶନ ପାଇପାରିବା।',nf:'ନାମ ଚିହ୍ନଟ ହେଲା ନାହିଁ। ଜନ୍ମ ତାରିଖ ଦେଇ ଚେଷ୍ଟା କରନ୍ତୁ।',dte:'ଜନ୍ମ ତାରିଖ ଦିଅନ୍ତୁ',priv:'ଗୋପନୀୟତା ନୀତି',terms:'ନିୟମାବଳୀ',disc:'ରାଶିଫଳ କେବଳ ମନୋରଞ୍ଜନ ଓ ସାଧାରଣ ସୂଚନା ପାଇଁ।'},
-en:{it:'📲 Install the app for your daily rashifal',ih:'Or tap the ⋮ menu at the top right of your browser and choose "Install app" or "Add to Home screen"',ii:'To install: tap Share → Add to Home Screen',ft:'Find your zodiac sign',tb1:'Date of birth',tb2:'Name',nph:'Type your name (English letters)',go:'Show my sign',w:'Western Sun sign',v:'Vedic Sun sign (approx.)',nr:'Sign by name letter (approx.)',moon:'Daily rashifal is based on your Moon sign, which needs your birth time and place.',read:"Read today's rashifal",chart:'See my full birth chart →',aff:'This is an affiliate link; we may earn a commission.',nf:"We couldn't match that name. Try your date of birth.",dte:'Please enter your date of birth',priv:'Privacy Policy',terms:'Terms',disc:'Horoscopes are for entertainment and general information only.'},
-hi:{it:'📲 रोज़ का राशिफल पाने के लिए ऐप इंस्टॉल करें',ih:'या ब्राउज़र में ऊपर दाईं ओर ⋮ मेनू खोलकर "Install app" या "Add to Home screen" चुनें',ii:'इंस्टॉल के लिए: Share बटन → Add to Home Screen',ft:'अपनी राशि जानें',tb1:'जन्म तिथि',tb2:'नाम',nph:'अपना नाम लिखें (अंग्रेज़ी अक्षरों में)',go:'राशि देखें',w:'पश्चिमी सूर्य राशि',v:'वैदिक सूर्य राशि (लगभग)',nr:'नाम के अक्षर से राशि (लगभग)',moon:'दैनिक राशिफल चंद्र राशि पर आधारित होता है, जिसके लिए जन्म का समय और स्थान चाहिए।',read:'आज का राशिफल पढ़ें',chart:'पूरी जन्म कुंडली देखें →',aff:'यह एक एफ़िलिएट लिंक है; हमें कमीशन मिल सकता है।',nf:'नाम पहचाना नहीं गया। जन्म तिथि से कोशिश करें।',dte:'कृपया जन्म तिथि दर्ज करें',priv:'गोपनीयता नीति',terms:'नियम और शर्तें',disc:'राशिफल केवल मनोरंजन और सामान्य जानकारी के लिए है।'}
+bn:{gs:'গ্রহশান্তি',it:'📲 প্রতিদিনের রাশিফল পেতে অ্যাপটি ইনস্টল করুন',ih:'অথবা ব্রাউজারের উপরের ডানদিকের ⋮ মেনুতে গিয়ে "Install app" বা "Add to Home screen" চাপুন',ii:'ইনস্টল করতে: Share বোতাম → Add to Home Screen',ft:'আপনার রাশি জানুন',tb1:'জন্মতারিখ',tb2:'নাম',nph:'আপনার নাম লিখুন (ইংরেজি অক্ষরে)',go:'রাশি দেখুন',w:'পশ্চিমী সূর্য রাশি',v:'বৈদিক সূর্য রাশি (প্রায়)',nr:'নামের অক্ষর অনুযায়ী রাশি (প্রায়)',moon:'দৈনিক রাশিফল চন্দ্র রাশির উপর নির্ভর করে, যা জানতে জন্মের সময় ও স্থান লাগে।',read:'আজকের রাশিফল পড়ুন',chart:'সম্পূর্ণ জন্মকুণ্ডলী দেখুন →',aff:'এটি একটি অ্যাফিলিয়েট লিংক; এর মাধ্যমে আমরা কমিশন পেতে পারি।',nf:'নামটি চেনা গেল না। জন্মতারিখ দিয়ে চেষ্টা করুন।',dte:'জন্মতারিখ দিন',priv:'গোপনীয়তা নীতি',terms:'শর্তাবলী',disc:'রাশিফল শুধুমাত্র বিনোদন ও সাধারণ তথ্যের জন্য।'},
+or:{gs:'ଗ୍ରହଶାନ୍ତି',it:'📲 ପ୍ରତିଦିନର ରାଶିଫଳ ପାଇଁ ଆପ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ',ih:'କିମ୍ବା ବ୍ରାଉଜରର ଉପର ଡାହାଣ ⋮ ମେନୁକୁ ଯାଇ "Install app" ବା "Add to Home screen" ଦବାନ୍ତୁ',ii:'ଇନଷ୍ଟଲ୍ ପାଇଁ: Share ବଟନ୍ → Add to Home Screen',ft:'ଆପଣଙ୍କ ରାଶି ଜାଣନ୍ତୁ',tb1:'ଜନ୍ମ ତାରିଖ',tb2:'ନାମ',nph:'ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ (ଇଂରାଜୀ ଅକ୍ଷରରେ)',go:'ରାଶି ଦେଖନ୍ତୁ',w:'ପାଶ୍ଚାତ୍ୟ ସୂର୍ଯ୍ୟ ରାଶି',v:'ବୈଦିକ ସୂର୍ଯ୍ୟ ରାଶି (ପ୍ରାୟ)',nr:'ନାମର ଅକ୍ଷର ଅନୁସାରେ ରାଶି (ପ୍ରାୟ)',moon:'ଦୈନିକ ରାଶିଫଳ ଚନ୍ଦ୍ର ରାଶି ଉପରେ ନିର୍ଭର କରେ, ଯାହା ଜାଣିବାକୁ ଜନ୍ମ ସମୟ ଓ ସ୍ଥାନ ଦରକାର।',read:'ଆଜିର ରାଶିଫଳ ପଢ଼ନ୍ତୁ',chart:'ସମ୍ପୂର୍ଣ୍ଣ ଜନ୍ମକୁଣ୍ଡଳୀ ଦେଖନ୍ତୁ →',aff:'ଏହା ଏକ ଆଫିଲିଏଟ୍ ଲିଙ୍କ୍; ଏହା ମାଧ୍ୟମରେ ଆମେ କମିଶନ ପାଇପାରିବା।',nf:'ନାମ ଚିହ୍ନଟ ହେଲା ନାହିଁ। ଜନ୍ମ ତାରିଖ ଦେଇ ଚେଷ୍ଟା କରନ୍ତୁ।',dte:'ଜନ୍ମ ତାରିଖ ଦିଅନ୍ତୁ',priv:'ଗୋପନୀୟତା ନୀତି',terms:'ନିୟମାବଳୀ',disc:'ରାଶିଫଳ କେବଳ ମନୋରଞ୍ଜନ ଓ ସାଧାରଣ ସୂଚନା ପାଇଁ।'},
+en:{gs:'Graha Shanti',it:'📲 Install the app for your daily rashifal',ih:'Or tap the ⋮ menu at the top right of your browser and choose "Install app" or "Add to Home screen"',ii:'To install: tap Share → Add to Home Screen',ft:'Find your zodiac sign',tb1:'Date of birth',tb2:'Name',nph:'Type your name (English letters)',go:'Show my sign',w:'Western Sun sign',v:'Vedic Sun sign (approx.)',nr:'Sign by name letter (approx.)',moon:'Daily rashifal is based on your Moon sign, which needs your birth time and place.',read:"Read today's rashifal",chart:'See my full birth chart →',aff:'This is an affiliate link; we may earn a commission.',nf:"We couldn't match that name. Try your date of birth.",dte:'Please enter your date of birth',priv:'Privacy Policy',terms:'Terms',disc:'Horoscopes are for entertainment and general information only.'},
+hi:{gs:'ग्रह शांति',it:'📲 रोज़ का राशिफल पाने के लिए ऐप इंस्टॉल करें',ih:'या ब्राउज़र में ऊपर दाईं ओर ⋮ मेनू खोलकर "Install app" या "Add to Home screen" चुनें',ii:'इंस्टॉल के लिए: Share बटन → Add to Home Screen',ft:'अपनी राशि जानें',tb1:'जन्म तिथि',tb2:'नाम',nph:'अपना नाम लिखें (अंग्रेज़ी अक्षरों में)',go:'राशि देखें',w:'पश्चिमी सूर्य राशि',v:'वैदिक सूर्य राशि (लगभग)',nr:'नाम के अक्षर से राशि (लगभग)',moon:'दैनिक राशिफल चंद्र राशि पर आधारित होता है, जिसके लिए जन्म का समय और स्थान चाहिए।',read:'आज का राशिफल पढ़ें',chart:'पूरी जन्म कुंडली देखें →',aff:'यह एक एफ़िलिएट लिंक है; हमें कमीशन मिल सकता है।',nf:'नाम पहचाना नहीं गया। जन्म तिथि से कोशिश करें।',dte:'कृपया जन्म तिथि दर्ज करें',priv:'गोपनीयता नीति',terms:'नियम और शर्तें',disc:'राशिफल केवल मनोरंजन और सामान्य जानकारी के लिए है।'}
 };
 const ENAMES = ['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
 const START_W = [[120,10],[219,11],[321,0],[420,1],[521,2],[621,3],[723,4],[823,5],[923,6],[1023,7],[1122,8],[1222,9]];
@@ -42,7 +41,11 @@ function buildExtras() {
   slot.innerHTML = '<div class="inst-title"></div><div id="installBtnHost"></div><div class="inst-hint"></div>';
   const fc = document.createElement('div');
   fc.id = 'finder'; fc.className = 'finder';
-  sw.before(slot); sw.before(fc);
+  const gs = document.createElement('a');
+  gs.id = 'gsBtn'; gs.href = GRAHASHANTI_URL;
+  gs.style.cssText = 'display:block;margin:16px 0;padding:14px;border-radius:12px;background:linear-gradient(135deg,#f59e0b,#d97706);color:#1a1033;font-weight:700;text-align:center;text-decoration:none';
+  sw.before(slot); sw.before(fc); sw.before(gs);
+  sw.style.display = 'none'; // search box hidden, button shown instead
   const ft = document.createElement('footer');
   ft.id = 'siteFooter'; ft.className = 'site-footer';
   document.body.appendChild(ft);
@@ -58,12 +61,18 @@ function paintExtras() {
   const slot = document.getElementById('installSlot');
   slot.style.display = standalone ? 'none' : 'block';
   slot.querySelector('.inst-title').textContent = x.it;
+  document.getElementById('gsBtn').textContent = '🪔 ' + x.gs;
 
-    const hint = slot.querySelector('.inst-hint');
-  hint.style.whiteSpace = 'pre-line';
-  hint.textContent = /iphone|ipad|ipod/i.test(navigator.userAgent)
-    ? FX.en.ii
-    : '1) Look at the top right\n2) Tap the 3 dots (⋮)\n3) Tap "Install app" or "Add to Home screen"';
+  const hint = slot.querySelector('.inst-hint');
+  if (/iphone|ipad|ipod/i.test(navigator.userAgent)) {
+    hint.textContent = FX.en.ii;
+  } else {
+    hint.innerHTML =
+      '<div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap">' +
+      '<span>1) Look at the top right</span><span>2) Tap the 3 dots (⋮)</span></div>' +
+      '<div>3) Tap "Install app" or "Add to Home screen"</div>';
+  }
+
   const input = fMode === 'dob'
     ? '<input id="fDobIn" type="date" value="' + esc(vDob) + '" oninput="vDob=this.value">'
     : '<input id="fNameIn" type="text" placeholder="' + esc(x.nph) + '" value="' + esc(vName) + '" oninput="vName=this.value">';
