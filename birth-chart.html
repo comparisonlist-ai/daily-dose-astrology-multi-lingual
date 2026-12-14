@@ -1,1 +1,112 @@
 
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Birth Chart | Astroseek</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#f8fafc;color:#0f172a;padding-bottom:40px}
+header{background:linear-gradient(135deg,#0f172a,#1e1b4b);color:#fde047;text-align:center;padding:24px 16px}
+header a{color:#cbd5e1;font-size:14px}
+main{max-width:600px;margin:auto;padding:16px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+input,select,button{width:100%;padding:12px;font-size:16px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#0f172a}
+button{background:#7c3aed;color:#fff;font-weight:700;border:0;margin-top:16px}
+#lang{width:auto;float:right}
+table{width:100%;border-collapse:collapse;margin-top:12px;background:#fff}
+td,th{border:1px solid #e2e8f0;padding:8px;text-align:left}
+#out h2{margin-top:20px;font-size:18px}
+small{display:block;margin-top:12px;color:#64748b}
+</style>
+</head>
+<body>
+<header><h1 data-t="title"></h1><a href="/">Astroseek</a></header>
+<main>
+<select id="lang"><option value="bn">বাংলা</option><option value="en">English</option></select>
+<div style="clear:both"></div>
+<label data-t="name"></label><input id="name">
+<label data-t="date"></label><input id="date" type="date">
+<label data-t="time"></label><input id="time" type="time">
+<label data-t="place"></label><select id="place"></select>
+<div id="manual" hidden>
+<label>Latitude</label><input id="lat" type="number" step="any">
+<label>Longitude (East +)</label><input id="lon" type="number" step="any">
+<label>UTC offset (India 5.5, Bangladesh 6)</label><input id="tz" type="number" step="0.25" value="5.5">
+</div>
+<button id="go" data-t="go"></button>
+<div id="out" aria-live="polite"></div>
+<small data-t="note"></small>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const T={
+bn:{title:"ফ্রি জন্মছক",name:"নাম",date:"জন্ম তারিখ",time:"জন্ম সময়",place:"জন্মস্থান",other:"অন্য জায়গা",go:"জন্মছক দেখুন",lagna:"লগ্ন",moon:"চন্দ্র রাশি",nak:"নক্ষত্র",pada:"পাদ",planet:"গ্রহ",sign:"রাশি",house:"ভাব",err:"সব ঘর পূরণ করুন।",note:"লাহিড়ী অয়নাংশ (আনুমানিক)। আপনার তথ্য কোথাও পাঠানো বা সংরক্ষণ করা হয় না।",
+signs:"মেষ,বৃষ,মিথুন,কর্কট,সিংহ,কন্যা,তুলা,বৃশ্চিক,ধনু,মকর,কুম্ভ,মীন",
+planets:"রবি,চন্দ্র,মঙ্গল,বুধ,বৃহস্পতি,শুক্র,শনি,রাহু,কেতু",
+naks:"অশ্বিনী,ভরণী,কৃত্তিকা,রোহিণী,মৃগশিরা,আর্দ্রা,পুনর্বসু,পুষ্যা,অশ্লেষা,মঘা,পূর্বফাল্গুনী,উত্তরফাল্গুনী,হস্তা,চিত্রা,স্বাতী,বিশাখা,অনুরাধা,জ্যেষ্ঠা,মূলা,পূর্বাষাঢ়া,উত্তরাষাঢ়া,শ্রবণা,ধনিষ্ঠা,শতভিষা,পূর্বভাদ্রপদ,উত্তরভাদ্রপদ,রেবতী"},
+en:{title:"Free Birth Chart",name:"Name",date:"Birth date",time:"Birth time",place:"Birth place",other:"Other place",go:"Show my chart",lagna:"Ascendant (Lagna)",moon:"Moon sign",nak:"Nakshatra",pada:"Pada",planet:"Planet",sign:"Sign",house:"House",err:"Please fill in all fields.",note:"Lahiri ayanamsa (approximate). Your details are not sent or saved.",
+signs:"Aries,Taurus,Gemini,Cancer,Leo,Virgo,Libra,Scorpio,Sagittarius,Capricorn,Aquarius,Pisces",
+planets:"Sun,Moon,Mars,Mercury,Jupiter,Venus,Saturn,Rahu,Ketu",
+naks:"Ashwini,Bharani,Krittika,Rohini,Mrigashira,Ardra,Punarvasu,Pushya,Ashlesha,Magha,Purva Phalguni,Uttara Phalguni,Hasta,Chitra,Swati,Vishakha,Anuradha,Jyeshtha,Mula,Purva Ashadha,Uttara Ashadha,Shravana,Dhanishta,Shatabhisha,Purva Bhadrapada,Uttara Bhadrapada,Revati"}};
+
+// name, latitude, longitude, UTC offset
+const P=[["Kolkata",22.57,88.36,5.5],["Howrah",22.59,88.31,5.5],["Siliguri",26.73,88.40,5.5],["Durgapur",23.52,87.31,5.5],["Asansol",23.68,86.96,5.5],["Dhaka",23.81,90.41,6],["Chattogram",22.36,91.78,6],["Rajshahi",24.37,88.60,6],["Khulna",22.85,89.54,6],["Sylhet",24.89,91.87,6],["Bhubaneswar",20.30,85.82,5.5],["Cuttack",20.46,85.88,5.5],["Puri",19.81,85.83,5.5],["Delhi",28.61,77.21,5.5],["Mumbai",19.08,72.88,5.5]];
+P.forEach((p,i)=>$("place").add(new Option(p[0],i)));
+$("place").add(new Option("","x"));
+$("place").onchange=()=>$("manual").hidden=$("place").value!=="x";
+
+function setLang(){
+ const t=T[$("lang").value];
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t[e.dataset.t]);
+ $("place").options[P.length].text=t.other;
+ if($("out").innerHTML)show();
+}
+$("lang").onchange=setLang;
+$("go").onclick=show;
+
+const norm=x=>((x%360)+360)%360, R=Math.PI/180;
+
+function show(){
+ const t=T[$("lang").value], out=$("out");
+ let la,lo,tz;
+ if($("place").value==="x"){
+  if(!$("lat").value||!$("lon").value||!$("tz").value){out.textContent=t.err;return}
+  la=+$("lat").value;lo=+$("lon").value;tz=+$("tz").value;
+ }else [,la,lo,tz]=P[$("place").value];
+ if(!$("date").value||!$("time").value){out.textContent=t.err;return}
+
+ const [y,m,d]=$("date").value.split("-").map(Number);
+ const [h,mi]=$("time").value.split(":").map(Number);
+ const when=new Date(Date.UTC(y,m-1,d,h,mi)-tz*3600000);
+ const days=(when-Date.UTC(2000,0,1,12))/86400000, c=days/36525;
+ const aya=23.853+0.013969*days/365.25;
+
+ const lons=["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn"]
+  .map(b=>norm(Astronomy.Ecliptic(Astronomy.GeoVector(b,when,true)).elon-aya));
+ const rahu=norm(125.04452-1934.136261*c-aya);
+ lons.push(rahu,norm(rahu+180));
+
+ const lst=norm(Astronomy.SiderealTime(when)*15+lo)*R;
+ const eps=(23.4393-0.013*c)*R;
+ const asc=norm(Math.atan2(Math.cos(lst),-(Math.sin(lst)*Math.cos(eps)+Math.tan(la*R)*Math.sin(eps)))/R-aya);
+
+ const signs=t.signs.split(","), names=t.planets.split(",");
+ const s=x=>Math.floor(x/30), deg=x=>(x%30).toFixed(1)+"°";
+ const span=360/27, n=Math.floor(lons[1]/span), pada=Math.floor(lons[1]%span/(span/4))+1;
+
+ out.innerHTML=`<h2></h2><table>
+ <tr><th>${t.lagna}</th><td>${signs[s(asc)]} ${deg(asc)}</td></tr>
+ <tr><th>${t.moon}</th><td>${signs[s(lons[1])]}</td></tr>
+ <tr><th>${t.nak}</th><td>${t.naks.split(",")[n]}, ${t.pada} ${pada}</td></tr></table>
+ <table><tr><th>${t.planet}</th><th>${t.sign}</th><th>°</th><th>${t.house}</th></tr>
+ ${lons.map((x,i)=>`<tr><td>${names[i]}</td><td>${signs[s(x)]}</td><td>${deg(x)}</td><td>${(s(x)-s(asc)+12)%12+1}</td></tr>`).join("")}</table>`;
+ out.querySelector("h2").textContent=$("name").value;
+}
+setLang();
+</script>
+</body>
+</html>
