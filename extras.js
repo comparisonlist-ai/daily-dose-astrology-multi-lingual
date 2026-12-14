@@ -58,7 +58,12 @@ function paintExtras() {
   const slot = document.getElementById('installSlot');
   slot.style.display = standalone ? 'none' : 'block';
   slot.querySelector('.inst-title').textContent = x.it;
-  slot.querySelector('.inst-hint').textContent = /iphone|ipad|ipod/i.test(navigator.userAgent) ? x.ii : x.ih;
+
+    const hint = slot.querySelector('.inst-hint');
+  hint.style.whiteSpace = 'pre-line';
+  hint.textContent = /iphone|ipad|ipod/i.test(navigator.userAgent)
+    ? FX.en.ii
+    : '1) Look at the top right\n2) Tap the 3 dots (⋮)\n3) Tap "Install app" or "Add to Home screen"';
   const input = fMode === 'dob'
     ? '<input id="fDobIn" type="date" value="' + esc(vDob) + '" oninput="vDob=this.value">'
     : '<input id="fNameIn" type="text" placeholder="' + esc(x.nph) + '" value="' + esc(vName) + '" oninput="vName=this.value">';
