@@ -9,193 +9,52 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="manifest" href="/manifest.json">
   <link rel="apple-touch-icon" href="/icon-512.png">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
-    :root {
-      --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
-      --card-bg: #ffffff;
-      --primary: #7c3aed;
-      --primary-accent: #d97706;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
-      --border-color: #e2e8f0;
-    }
+    :root{--bg-gradient:linear-gradient(135deg,#0f172a 0%,#1e1b4b 100%);--card-bg:#fff;--primary:#7c3aed;--primary-accent:#d97706;--text-main:#0f172a;--text-muted:#64748b;--border-color:#e2e8f0}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#f8fafc;color:var(--text-main);min-height:100vh;padding-bottom:40px}
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    .hero{background:var(--bg-gradient);color:#fff;padding:40px 20px 60px;text-align:center}
+    .hero-logo{width:72px;height:72px;border-radius:18px;margin:0 auto 12px;display:block;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+    .hero-content{max-width:800px;margin:0 auto}
+    .hero h1{font-size:28px;font-weight:700;letter-spacing:-.5px;margin-bottom:8px;background:linear-gradient(to right,#fde047,#f59e0b);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+    .hero p{font-size:15px;color:#cbd5e1}
+    .date-badge{display:inline-block;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.15);padding:6px 16px;border-radius:20px;font-size:13px;color:#f1f5f9;margin-top:14px}
 
-    body {
-      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      background: #f8fafc;
-      color: var(--text-main);
-      min-height: 100vh;
-      padding-bottom: 40px;
-    }
+    .container{max-width:1000px;margin:-30px auto 0;padding:0 16px;position:relative;z-index:10}
+    .btn{display:block;margin-bottom:12px;padding:14px;border-radius:12px;color:#fff;font-weight:700;text-align:center;text-decoration:none}
+    .btn-book{background:#d97706}
+    .btn-chart{background:#7c3aed;margin-bottom:20px}
 
-    /* Hero */
-    .hero {
-      background: var(--bg-gradient);
-      color: #ffffff;
-      padding: 40px 20px 60px;
-      text-align: center;
-    }
-    .hero-logo {
-      width: 72px;
-      height: 72px;
-      border-radius: 18px;
-      margin: 0 auto 12px;
-      display: block;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-    }
-    .hero-content { max-width: 800px; margin: 0 auto; }
-    .hero h1 {
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: -0.5px;
-      margin-bottom: 8px;
-      background: linear-gradient(to right, #fde047, #f59e0b);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      color: transparent;
-    }
-    .hero p { font-size: 15px; color: #cbd5e1; }
-    .date-badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.1);
-      -webkit-backdrop-filter: blur(8px);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      padding: 6px 16px;
-      border-radius: 20px;
-      font-size: 13px;
-      color: #f1f5f9;
-      margin-top: 14px;
-    }
+    #result-container{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+    @media (min-width:700px){#result-container{grid-template-columns:repeat(3,minmax(0,1fr))!important}.hero h1{font-size:34px}}
+    .rashi-card.open{grid-column:1/-1!important}
 
-    /* Container */
-    .container {
-      max-width: 1000px;
-      margin: -30px auto 0;
-      padding: 0 16px;
-      position: relative;
-      z-index: 10;
-    }
+    .rashi-card{background:var(--card-bg);border:1px solid var(--border-color);border-radius:16px;padding:16px;box-shadow:0 2px 10px rgba(0,0,0,.03);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;cursor:pointer;overflow-wrap:anywhere}
+    .rashi-card:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(0,0,0,.08);border-color:#cbd5e1}
+    .rashi-card[data-sign]{position:relative;overflow:hidden;isolation:isolate}
+    .rashi-card[data-sign]::after{content:attr(data-sign);position:absolute;right:-6px;bottom:-18px;font-size:120px;line-height:1;font-family:'Noto Sans Symbols','Segoe UI Symbol',sans-serif;color:#7c3aed;opacity:.09;z-index:-1;pointer-events:none}
 
-    /* Grid: 2 columns on phones, 3 on larger screens */
-    #result-container {
-      display: grid !important;
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      gap: 12px !important;
-    }
-    @media (min-width: 700px) {
-      #result-container { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
-      .hero h1 { font-size: 34px; }
-    }
-    .rashi-card.open { grid-column: 1 / -1 !important; }
-
-    /* Cards */
-    .rashi-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: 16px;
-      padding: 16px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-      cursor: pointer;
-      overflow-wrap: anywhere;
-    }
-    .rashi-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-      border-color: #cbd5e1;
-    }
-    .card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-    .card-title { font-size: 17px; font-weight: 700; color: var(--text-main); }
-    .card-title span {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--primary-accent);
-      margin-left: 4px;
-    }
-    .symbol-pill {
-      background: #f1f5f9;
-      color: #475569;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 12px;
-      white-space: nowrap;
-    }
-    .meta-info {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-    }
-    .meta-info span {
-      background: #f8fafc;
-      padding: 4px 8px;
-      border-radius: 6px;
-      border: 1px solid #f1f5f9;
-    }
-    .prediction-preview { font-size: 13.5px; line-height: 1.55; color: #334155; }
-
-    /* Expanded details */
-    .expanded-details {
-      display: none;
-      margin-top: 14px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border-color);
-      animation: fadeIn 0.25s ease-in-out;
-    }
-    .detail-section { margin-bottom: 10px; }
-    .detail-section label {
-      display: block;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      color: var(--primary);
-      margin-bottom: 3px;
-    }
-    .detail-section p { font-size: 13px; line-height: 1.55; color: #475569; }
-    .click-hint {
-      display: block;
-      text-align: right;
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--primary);
-      margin-top: 10px;
-    }
-    .loading {
-      grid-column: 1 / -1;
-      text-align: center;
-      color: var(--text-muted);
-      padding: 40px;
-      font-size: 15px;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(-4px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      * { animation: none !important; transition: none !important; }
-    }
+    .card-header{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+    .card-title{font-size:15px!important;font-weight:700;color:var(--text-main);overflow-wrap:normal}
+    .card-title span{display:block;font-size:13px;font-weight:500;color:var(--primary-accent)}
+    .symbol-pill{background:#f1f5f9;color:#475569;font-size:12px;font-weight:600;padding:4px 10px;border-radius:12px;white-space:nowrap}
+    .meta-info{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--text-muted);margin-bottom:12px}
+    .meta-info span{background:#f8fafc;padding:4px 8px;border-radius:6px;border:1px solid #f1f5f9}
+    .prediction-preview{font-size:13.5px;line-height:1.55;color:#334155}
+    .expanded-details{display:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--border-color);animation:fadeIn .25s ease-in-out}
+    .detail-section{margin-bottom:10px}
+    .detail-section label{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--primary);margin-bottom:3px}
+    .detail-section p{font-size:13px;line-height:1.55;color:#475569}
+    .click-hint{display:block;text-align:right;font-size:11px;font-weight:600;color:var(--primary);margin-top:10px}
+    .loading{grid-column:1/-1;text-align:center;color:var(--text-muted);padding:40px;font-size:15px}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:translateY(0)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   </style>
-
   <link rel="stylesheet" href="theme.css">
 </head>
 <body>
@@ -207,29 +66,22 @@
       <p>Daily Rashifal &amp; Planetary Insights</p>
       <div id="loading-date" class="date-badge"></div>
     </div>
-
-    <style>
-      .card-title{font-size:15px!important;overflow-wrap:normal}
-      .card-title span{display:block;margin-left:0!important}
-    </style>
   </header>
 
   <main class="container">
-    <!-- Old search box kept hidden so script.js does not break -->
+    <!-- Hidden search box so script.js does not break -->
     <div class="search-wrapper" style="display:none">
       <input type="search" id="searchInput" aria-label="Search zodiac sign">
     </div>
 
-    <a href="https://astroseek.solutions/ebooks.html" style="display:block;margin-bottom:12px;padding:14px;border-radius:12px;background:#d97706;color:#fff;font-weight:700;text-align:center;text-decoration:none">🪔 গ্রহশান্তি ই-বুক · Grahashanti Ebooks</a>
-
-    <a href="/birth-chart.html" style="display:block;margin-bottom:20px;padding:14px;border-radius:12px;background:#7c3aed;color:#fff;font-weight:700;text-align:center;text-decoration:none">🔮 ফ্রি জন্মছক · Free Birth Chart</a>
+    <a class="btn btn-book" href="https://astroseek.solutions/ebooks.html">🪔 গ্রহশান্তি ই-বুক · Grahashanti Ebooks</a>
+    <a class="btn btn-chart" href="/birth-chart.html">🔮 ফ্রি জন্মছক · Free Birth Chart</a>
 
     <div id="result-container">
       <div class="loading">Fetching predictions from stars...</div>
     </div>
   </main>
 
-  <!-- Shows today's date; your script.js can still overwrite #loading-date if it sets one -->
   <script>
     (function () {
       var el = document.getElementById('loading-date');
@@ -242,27 +94,6 @@
   </script>
 
   <script src="/script.js"></script>
-
-  <style>
-    .rashi-card[data-sign] {
-      position: relative;
-      overflow: hidden;
-      isolation: isolate;
-    }
-    .rashi-card[data-sign]::after {
-      content: attr(data-sign);
-      position: absolute;
-      right: -6px;
-      bottom: -18px;
-      font-size: 120px;
-      line-height: 1;
-      font-family: 'Noto Sans Symbols', 'Segoe UI Symbol', sans-serif;
-      color: #7c3aed;
-      opacity: 0.09;
-      z-index: -1;
-      pointer-events: none;
-    }
-  </style>
 
   <script>
     (function () {
@@ -286,46 +117,47 @@
       decorate();
     })();
   </script>
+
   <script src="/extras.js"></script>
 
   <script>
-  (function () {
-    var one = /^\s*[1১୧१]\s*[).]/, two = /^\s*[2২୨२]\s*[).]/;
-    var br2 = /\s*(<br\s*\/?>|\n)\s*(?=[2২୨२]\s*[).])/;
+    (function () {
+      var one = /^\s*[1১୧१]\s*[).]/, two = /^\s*[2২୨२]\s*[).]/;
+      var br2 = /\s*(<br\s*\/?>|\n)\s*(?=[2২୨२]\s*[).])/;
 
-    function row(el) {
-      el.style.fontSize = '12px';
-      el.style.whiteSpace = 'nowrap';
-    }
+      function row(el) {
+        el.style.fontSize = '12px';
+        el.style.whiteSpace = 'nowrap';
+      }
 
-    function join() {
-      document.body.querySelectorAll('*:not(script):not(style)').forEach(function (a) {
-        if (a.dataset.joined || !one.test(a.textContent)) return;
+      function join() {
+        document.body.querySelectorAll('*:not(script):not(style)').forEach(function (a) {
+          if (a.dataset.joined || !one.test(a.textContent)) return;
 
-        // Case 1: both steps are inside one element
-        var onlyBr = Array.prototype.every.call(a.children, function (c) { return c.tagName === 'BR'; });
-        if (onlyBr && br2.test(a.innerHTML)) {
-          a.innerHTML = a.innerHTML.replace(br2, '<span style="display:inline-block;width:16px"></span>');
-          a.style.fontSize = '12px';
+          // Both steps inside one element
+          var onlyBr = Array.prototype.every.call(a.children, function (c) { return c.tagName === 'BR'; });
+          if (onlyBr && br2.test(a.innerHTML)) {
+            a.innerHTML = a.innerHTML.replace(br2, '<span style="display:inline-block;width:16px"></span>');
+            a.style.fontSize = '12px';
+            a.dataset.joined = '1';
+            return;
+          }
+
+          // Each step in a separate element
+          var b = a.nextElementSibling, br = null;
+          if (b && b.tagName === 'BR') { br = b; b = b.nextElementSibling; }
+          if (!b || !two.test(b.textContent)) return;
+          if (br) br.remove();
+          row(a); row(b);
+          a.style.display = b.style.display = 'inline-block';
+          a.style.marginRight = '16px';
           a.dataset.joined = '1';
-          return;
-        }
+        });
+      }
 
-        // Case 2: each step is a separate element
-        var b = a.nextElementSibling, br = null;
-        if (b && b.tagName === 'BR') { br = b; b = b.nextElementSibling; }
-        if (!b || !two.test(b.textContent)) return;
-        if (br) br.remove();
-        row(a); row(b);
-        a.style.display = b.style.display = 'inline-block';
-        a.style.marginRight = '16px';
-        a.dataset.joined = '1';
-      });
-    }
-
-    new MutationObserver(join).observe(document.body, { childList: true, subtree: true });
-    join();
-  })();
-</script>
+      new MutationObserver(join).observe(document.body, { childList: true, subtree: true });
+      join();
+    })();
+  </script>
 </body>
 </html>
