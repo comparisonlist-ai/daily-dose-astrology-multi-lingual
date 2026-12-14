@@ -108,5 +108,35 @@ function show(){
 }
 setLang();
 </script>
+
+<script>
+function picker(id,parts){
+ const box=$(id);box.type="hidden";
+ const row=document.createElement("div");
+ row.style.cssText="display:flex;gap:8px";
+ const sels=parts.map(([title,list])=>{
+  const s=document.createElement("select");
+  s.add(new Option(title,""));
+  list.forEach(([text,val])=>s.add(new Option(text,val)));
+  row.append(s);return s;
+ });
+ row.onchange=()=>{
+  const v=sels.map(s=>s.value);
+  if(v.includes("")){box.value="";return}
+  if(id==="time"){box.value=v.join(":");return}
+  const [d,m,y]=v;
+  box.value=new Date(Date.UTC(y,m-1,d)).getUTCDate()==d?`${y}-${m}-${d}`:"";
+ };
+ box.after(row);
+}
+const two=n=>String(n).padStart(2,"0");
+const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>[two(a+i),two(a+i)]);
+picker("date",[["Day",range(1,31)],
+ ["Month","Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ").map((m,i)=>[m,two(i+1)])],
+ ["Year",range(1920,2026).reverse()]]);
+picker("time",[["Hour",Array.from({length:24},(_,h)=>[(h%12||12)+(h<12?" AM":" PM"),two(h)])],
+ ["Minute",range(0,59)]]);
+</script>
+ 
 </body>
 </html>
