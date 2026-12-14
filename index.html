@@ -287,5 +287,45 @@
     })();
   </script>
   <script src="/extras.js"></script>
+
+  <script>
+  (function () {
+    var one = /^\s*[1১୧१]\s*[).]/, two = /^\s*[2২୨२]\s*[).]/;
+    var br2 = /\s*(<br\s*\/?>|\n)\s*(?=[2২୨२]\s*[).])/;
+
+    function row(el) {
+      el.style.fontSize = '12px';
+      el.style.whiteSpace = 'nowrap';
+    }
+
+    function join() {
+      document.body.querySelectorAll('*:not(script):not(style)').forEach(function (a) {
+        if (a.dataset.joined || !one.test(a.textContent)) return;
+
+        // Case 1: both steps are inside one element
+        var onlyBr = Array.prototype.every.call(a.children, function (c) { return c.tagName === 'BR'; });
+        if (onlyBr && br2.test(a.innerHTML)) {
+          a.innerHTML = a.innerHTML.replace(br2, '<span style="display:inline-block;width:16px"></span>');
+          a.style.fontSize = '12px';
+          a.dataset.joined = '1';
+          return;
+        }
+
+        // Case 2: each step is a separate element
+        var b = a.nextElementSibling, br = null;
+        if (b && b.tagName === 'BR') { br = b; b = b.nextElementSibling; }
+        if (!b || !two.test(b.textContent)) return;
+        if (br) br.remove();
+        row(a); row(b);
+        a.style.display = b.style.display = 'inline-block';
+        a.style.marginRight = '16px';
+        a.dataset.joined = '1';
+      });
+    }
+
+    new MutationObserver(join).observe(document.body, { childList: true, subtree: true });
+    join();
+  })();
+</script>
 </body>
 </html>
