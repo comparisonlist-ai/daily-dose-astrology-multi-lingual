@@ -1,3 +1,11 @@
+const GIVEAWAY_URL = 'https://forms.gle/rd9cYixLLnJx3qdZ7';
+const GTXT = {
+  en:'🎁 New Year 2027 Giveaway · Join Free',
+  bn:'🎁 নববর্ষ ২০২৭ গিভঅ্যাওয়ে · বিনামূল্যে যোগ দিন',
+  or:'🎁 ନବବର୍ଷ 2027 ଗିଭଅୱେ · ମାଗଣାରେ ଯୋଗ ଦିଅନ୍ତୁ',
+  hi:'🎁 नव वर्ष 2027 गिवअवे · फ्री में जुड़ें'
+};
+
 const AFFILIATE_URL = ''; // paste your birth-chart affiliate link here
 const GRAHASHANTI_URL = '/birth-chart.html'; // page opened by the Graha Shanti button
 const FX = {
@@ -42,9 +50,11 @@ function buildExtras() {
   const fc = document.createElement('div');
   fc.id = 'finder'; fc.className = 'finder';
   const gs = document.createElement('a');
-  gs.id = 'gsBtn'; gs.href = GRAHASHANTI_URL;
-  gs.style.cssText = 'display:block;margin:16px 0;padding:14px;border-radius:12px;background:linear-gradient(135deg,#f59e0b,#d97706);color:#1a1033;font-weight:700;text-align:center;text-decoration:none';
-  sw.before(slot); sw.before(fc); sw.before(gs);
+  gs.id = 'gsBtn'; gs.href = GIVEAWAY_URL; gs.target = '_blank'; gs.rel = 'noopener';
+  gs.style.cssText = 'display:block;max-width:420px;margin:14px auto 0;padding:12px 14px;border-radius:12px;background:linear-gradient(135deg,#f59e0b,#d97706);color:#1a1033;font-weight:700;text-align:center;text-decoration:none';
+  const dt = document.getElementById('loading-date');
+  if (dt) dt.after(gs); else sw.before(gs);
+  sw.before(slot); sw.before(fc);
   sw.style.display = 'none'; // search box hidden, button shown instead
   const ft = document.createElement('footer');
   ft.id = 'siteFooter'; ft.className = 'site-footer';
@@ -61,7 +71,7 @@ function paintExtras() {
   const slot = document.getElementById('installSlot');
   slot.style.display = standalone ? 'none' : 'block';
   slot.querySelector('.inst-title').textContent = x.it;
-  document.getElementById('gsBtn').textContent = '🪔 ' + x.gs;
+  document.getElementById('gsBtn').textContent = GTXT[lang] || GTXT.en;
 
   const hint = slot.querySelector('.inst-hint');
   if (/iphone|ipad|ipod/i.test(navigator.userAgent)) {
