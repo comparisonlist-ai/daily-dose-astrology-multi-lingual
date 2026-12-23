@@ -1,6 +1,6 @@
 {
-  "date": "23 Dec 2026",
-  "moonRashi": "Taurus",
+  "date": "24 Dec 2026",
+  "moonRashi": "Gemini",
   "rashis": [
     {
       "name": "Aries",
@@ -8,42 +8,42 @@
       "symbol": "Ram",
       "luckyColor": "Red",
       "luckyNumber": 3,
-      "summary": "Fresh energy helps you tackle lingering tasks before the year wraps up. Take a moment to celebrate small wins today.",
-      "love": "A warm conversation brings you closer to someone special.",
-      "career": "Focus on tying up loose ends rather than starting big projects.",
-      "health": "A brisk walk outdoors will clear your mind nicely.",
+      "summary": "Focus on small joyful tasks today. A calm pace helps you enjoy the cheerful spirit around you.",
+      "love": "Share a warm compliment with someone special.",
+      "career": "Wrap up pending items neatly before taking a well-earned break.",
+      "health": "Stretch gently in the morning to stay limber and refreshed.",
       "i18n": {
         "en": {
           "name": "Aries",
           "color": "Red",
-          "summary": "Fresh energy helps you tackle lingering tasks before the year wraps up. Take a moment to celebrate small wins today.",
-          "love": "A warm conversation brings you closer to someone special.",
-          "career": "Focus on tying up loose ends rather than starting big projects.",
-          "health": "A brisk walk outdoors will clear your mind nicely."
+          "summary": "Focus on small joyful tasks today. A calm pace helps you enjoy the cheerful spirit around you.",
+          "love": "Share a warm compliment with someone special.",
+          "career": "Wrap up pending items neatly before taking a well-earned break.",
+          "health": "Stretch gently in the morning to stay limber and refreshed."
         },
         "hi": {
           "name": "मेष",
           "color": "लाल",
-          "summary": "नई ऊर्जा आपको साल खत्म होने से पहले अटके हुए कामों को निपटाने में मदद करेगी। आज अपनी छोटी-छोटी सफलताओं का जश्न मनाने के लिए थोड़ा समय निकालें।",
-          "love": "एक प्यार भरी बातचीत आपको किसी खास के और करीब लाएगी।",
-          "career": "बड़े प्रोजेक्ट शुरू करने के बजाय अधूरे कामों को पूरा करने पर ध्यान दें।",
-          "health": "बाहर तेज़ कदमों से टहलने से आपका मन एकदम हल्का और तरोताज़ा हो जाएगा।"
+          "summary": "आज छोटे-छोटे खुशी देने वाले कामों पर ध्यान दें। शांत रफ्तार से काम करने पर आप आसपास के खुशमिजाज माहौल का आनंद ले पाएंगे।",
+          "love": "किसी खास इंसान की दिल से तारीफ करें।",
+          "career": "ब्रेक लेने से पहले अपने बचे हुए कामों को अच्छे से पूरा कर लें।",
+          "health": "शरीर को लचीला और तरोताजा रखने के लिए सुबह हल्की स्ट्रेचिंग करें।"
         },
         "bn": {
           "name": "মেষ",
           "color": "লাল",
-          "summary": "বছর শেষ হওয়ার আগে জমে থাকা কাজগুলো সেরে ফেলতে আজ নতুন উদ্যম পাবেন। ছোট ছোট সাফল্যগুলো আজ একটু সময় নিয়ে উদযাপন করুন।",
-          "love": "আন্তরিক কথাবার্তা আপনাকে বিশেষ কারও আরও কাছাকাছি নিয়ে আসবে।",
-          "career": "বড় কোনো প্রকল্প শুরু করার চেয়ে অসমাপ্ত কাজগুলো শেষ করার দিকে মন দিন।",
-          "health": "বাইরে কিছুক্ষণ দ্রুত হাঁটাহাঁটি করলে আপনার মন বেশ ফুরফুরে হয়ে উঠবে।"
+          "summary": "আজ ছোট ছোট আনন্দদায়ক কাজে মন দিন। শান্ত গতিতে চললে চারপাশের আনন্দময় পরিবেশ উপভোগ করতে পারবেন।",
+          "love": "বিশেষ কাউকে আন্তরিক কোনো প্রশংসা করুন।",
+          "career": "প্রাপ্য বিরতি নেওয়ার আগে বাকি থাকা কাজগুলো গুছিয়ে শেষ করুন।",
+          "health": "শরীর সতেজ ও নমনীয় রাখতে সকালে হালকা স্ট্রেচিং করুন।"
         },
         "or": {
           "name": "ମେଷ",
           "color": "ଲାଲ୍",
-          "summary": "ନୂତନ ଶକ୍ତି ବର୍ଷ ଶେଷ ହେବା ପୂର୍ବରୁ ଅଧା ରହିଥିବା କାମଗୁଡ଼ିକୁ ଶେଷ କରିବାରେ ସାହାଯ୍ୟ କରିବ। ଆଜି ଛୋଟ ଛୋଟ ସଫଳତା ପାଇଁ ଆନନ୍ଦ ମନାନ୍ତୁ।",
-          "love": "ଏକ ମଧୁର କଥାବାର୍ତ୍ତା ଆପଣଙ୍କୁ ଜଣେ ସ୍ୱତନ୍ତ୍ର ବ୍ୟକ୍ତିଙ୍କ ନିକଟତର କରିବ।",
-          "career": "ବଡ଼ ପ୍ରକଳ୍ପ ଆରମ୍ଭ କରିବା ବଦଳରେ ପୂର୍ବର କାମଗୁଡ଼ିକୁ ଶେଷ କରିବା ଉପରେ ଧ୍ୟାନ ଦିଅନ୍ତୁ।",
-          "health": "ବାହାରେ ଟିକେ ଚାଲିବା ଦ୍ୱାରା ଆପଣଙ୍କ ମନ ପ୍ରଫୁଲ୍ଲ ରହିବ।"
+          "summary": "ଆଜି ଛୋଟ ଖୁସିର କାମଗୁଡ଼ିକ ଉପରେ ଧ୍ୟାନ ଦିଅନ୍ତୁ। ଏକ ଶାନ୍ତ ଗତି ଆପଣଙ୍କୁ ଚାରିପାଖର ଆନନ୍ଦମୟ ପରିବେଶକୁ ଉପଭୋଗ କରିବାରେ ସାହାଯ୍ୟ କରିବ।",
+          "love": "କାହାକୁ ବିଶେଷ ପ୍ରଶଂସା କରନ୍ତୁ, ସମ୍ପର୍କ ଆହୁରି ମଜଭୁତ ହେବ।",
+          "career": "ଭଲ ଛୁଟି ନେବା ପୂର୍ବରୁ ଅଧାରା ରହିଥିବା କାମଗୁଡ଼ିକୁ ଶେଷ କରନ୍ତୁ।",
+          "health": "ଶରୀରକୁ ସତେଜ ରଖିବା ପାଇଁ ସକାଳେ ହାଲକା Stretching କରନ୍ତୁ।"
         }
       }
     },
@@ -53,42 +53,42 @@
       "symbol": "Bull",
       "luckyColor": "Green",
       "luckyNumber": 6,
-      "summary": "Steady patience brings comfort and clarity to your day. Trust your natural rhythm and enjoy simple pleasures.",
-      "love": "Show appreciation through a thoughtful, practical gesture.",
-      "career": "Your calm approach helps resolve a minor team misunderstanding.",
-      "health": "Stay hydrated and enjoy a nourishing, warm meal.",
+      "summary": "Comfort and steady routines bring you peace today. Take time to appreciate simple pleasures with loved ones.",
+      "love": "A cozy conversation deepens your sense of connection.",
+      "career": "Organize your workspace to clear your mind for the holidays.",
+      "health": "Enjoy a nourishing, warm meal at an unhurried pace.",
       "i18n": {
         "en": {
           "name": "Taurus",
           "color": "Green",
-          "summary": "Steady patience brings comfort and clarity to your day. Trust your natural rhythm and enjoy simple pleasures.",
-          "love": "Show appreciation through a thoughtful, practical gesture.",
-          "career": "Your calm approach helps resolve a minor team misunderstanding.",
-          "health": "Stay hydrated and enjoy a nourishing, warm meal."
+          "summary": "Comfort and steady routines bring you peace today. Take time to appreciate simple pleasures with loved ones.",
+          "love": "A cozy conversation deepens your sense of connection.",
+          "career": "Organize your workspace to clear your mind for the holidays.",
+          "health": "Enjoy a nourishing, warm meal at an unhurried pace."
         },
         "hi": {
           "name": "वृषभ",
           "color": "हरा",
-          "summary": "लगातार धैर्य रखने से आज आपके दिन में सुकून और स्पष्टता आएगी। अपनी स्वाभाविक रफ़्तार पर भरोसा रखें और छोटी-छोटी खुशियों का आनंद लें।",
-          "love": "किसी समझदारी भरे और काम के छोटे से कदम से अपना प्यार और आभार जताएं।",
-          "career": "आपका शांत स्वभाव टीम के बीच हुई किसी छोटी गलतफहमी को सुलझाने में मदद करेगा।",
-          "health": "पर्याप्त पानी पिएं और पौष्टिक, गर्म भोजन का आनंद लें।"
+          "summary": "आज आराम और नियमित दिनचर्या से आपको सुकून मिलेगा। अपनों के साथ छोटी-छोटी खुशियों का आनंद लेने के लिए समय निकालें।",
+          "love": "एक सुकून भरी बातचीत आपके रिश्ते को और गहरा करेगी।",
+          "career": "छुट्टियों से पहले मन शांत रखने के लिए अपनी काम करने की जगह को व्यवस्थित करें।",
+          "health": "बिना किसी जल्दबाजी के आराम से गरमागरम और पौष्टिक खाने का आनंद लें।"
         },
         "bn": {
           "name": "বৃষ",
           "color": "সবুজ",
-          "summary": "স্থির ধৈর্য আজ আপনার দিনে স্বস্তি ও স্পষ্টতা নিয়ে আসবে। নিজের স্বাভাবিক ছন্দে আস্থা রাখুন এবং জীবনের ছোট ছোট আনন্দ উপভোগ করুন।",
-          "love": "বাস্তবসম্মত ও সুন্দর কোনো কাজের মাধ্যমে প্রিয়জনের প্রতি কৃতজ্ঞতা প্রকাশ করুন।",
-          "career": "আপনার শান্ত মনোভাব দলের ভেতরের ছোটখাটো ভুল বোঝাবুঝি মেটাতে সাহায্য করবে।",
-          "health": "পর্যাপ্ত পানি পান করুন এবং গরম ও পুষ্টিকর খাবার উপভোগ করুন।"
+          "summary": "আজ আরাম ও নিয়মিত রুটিন আপনাকে শান্তি দেবে। প্রিয়জনদের সাথে ছোট ছোট আনন্দ উপভোগ করার জন্য সময় বের করুন।",
+          "love": "আন্তরিক ও ঘরোয়া কথোপকথন আপনাদের সম্পর্ককে আরও গভীর করবে।",
+          "career": "ছুটির আমেজের জন্য মন হালকা করতে আপনার কাজের জায়গাটি গুছিয়ে রাখুন।",
+          "health": "তাড়াহুড়ো না করে সময় নিয়ে পুষ্টিকর ও গরম খাবার উপভোগ করুন।"
         },
         "or": {
           "name": "ବୃଷ",
           "color": "ସବୁଜ",
-          "summary": "ଧୈର୍ଯ୍ୟ ଆପଣଙ୍କ ଦିନକୁ ଶାନ୍ତ ଏବଂ ସ୍ପଷ୍ଟ କରିବ। ନିଜର ସ୍ୱାଭାବିକ ଗତିକୁ ବିଶ୍ୱାସ କରନ୍ତୁ ଏବଂ ସାଧାରଣ ଖୁସିଗୁଡ଼ିକୁ ଉପଭୋଗ କରନ୍ତୁ।",
-          "love": "କିଛି ଭଲ ଏବଂ ବ୍ୟବହାରିକ କାମ ଦ୍ୱାରା ନିଜର ଭଲପାଇବା ଜାହିର କରନ୍ତୁ।",
-          "career": "ଆପଣଙ୍କର ଶାନ୍ତ ସ୍ୱଭାବ ଦଳ ଭିତରେ ଥିବା ଏକ ଛୋଟ ଭୁଲ୍ ବୁଝାମଣାକୁ ଦୂର କରିବାରେ ସାହାଯ୍ୟ କରିବ।",
-          "health": "ପର୍ଯ୍ୟାପ୍ତ ପାଣି ପିଅନ୍ତୁ ଏବଂ ପୌଷ୍ଟିକ ତଥା ଗରମ ଖାଦ୍ୟ ଖାଆନ୍ତୁ।"
+          "summary": "ଆଜି ଆରାମ ଏବଂ ସରଳ ରୁଟିନ୍ ଆପଣଙ୍କୁ ଶାନ୍ତି ଦେବ। ପ୍ରିୟଜନଙ୍କ ସହିତ ସରଳ ଖୁସିଗୁଡ଼ିକୁ ଉପଭୋଗ କରିବା ପାଇଁ କିଛି ସମୟ ଦିଅନ୍ତୁ।",
+          "love": "ଏକ ମଧୁର କଥୋପକଥନ ଆପଣଙ୍କ ସମ୍ପର୍କକୁ ଆହୁରି ନିବିଡ଼ କରିବ।",
+          "career": "ଛୁଟି ପାଇଁ ମନକୁ ହାଲ୍‌କା କରିବାକୁ ଆପଣଙ୍କ କାମ କରିବା ସ୍ଥାନକୁ ସଜାଡ଼ି ରଖନ୍ତୁ।",
+          "health": "ଧୀରେ ଧୀରେ ଭଲ ଏବଂ ପୌଷ୍ଟିକ ଖାଦ୍ୟ ଖାଆନ୍ତୁ।"
         }
       }
     },
@@ -98,42 +98,42 @@
       "symbol": "Twins",
       "luckyColor": "Yellow",
       "luckyNumber": 5,
-      "summary": "Curiosity sparks pleasant conversations and helpful new ideas. Keep an open mind as plans gently shift.",
-      "love": "Playful banter lifts the mood in your close relationships.",
-      "career": "Jot down sudden inspirations so you can revisit them next week.",
-      "health": "Take short screen breaks to rest your eyes and shoulders.",
+      "summary": "Your natural curiosity sparks lighthearted chats today. Keep your plans flexible to welcome pleasant surprises.",
+      "love": "Shared laughter brings a fresh spark to your evening.",
+      "career": "Jot down creative ideas for the coming year while they are fresh.",
+      "health": "Take short screen breaks throughout the day to rest your eyes.",
       "i18n": {
         "en": {
           "name": "Gemini",
           "color": "Yellow",
-          "summary": "Curiosity sparks pleasant conversations and helpful new ideas. Keep an open mind as plans gently shift.",
-          "love": "Playful banter lifts the mood in your close relationships.",
-          "career": "Jot down sudden inspirations so you can revisit them next week.",
-          "health": "Take short screen breaks to rest your eyes and shoulders."
+          "summary": "Your natural curiosity sparks lighthearted chats today. Keep your plans flexible to welcome pleasant surprises.",
+          "love": "Shared laughter brings a fresh spark to your evening.",
+          "career": "Jot down creative ideas for the coming year while they are fresh.",
+          "health": "Take short screen breaks throughout the day to rest your eyes."
         },
         "hi": {
           "name": "मिथुन",
           "color": "पीला",
-          "summary": "आपकी जिज्ञासा से अच्छी बातचीत शुरू होगी और नए, उपयोगी विचार आएंगे। योजनाओं में हल्का बदलाव होने पर अपना मन खुला रखें।",
-          "love": "हल्की-फुल्की हंसी-मज़ाक से आपके करीबी रिश्तों का माहौल खुशनुमा हो जाएगा।",
-          "career": "अचानक आने वाले अच्छे विचारों को लिख लें, ताकि अगले हफ्ते उन पर काम कर सकें।",
-          "health": "आंखों और कंधों को आराम देने के लिए स्क्रीन से छोटे-छोटे ब्रेक लेते रहें।"
+          "summary": "आपकी स्वाभाविक जिज्ञासा आज हल्की-फुल्की बातचीत शुरू करेगी। सुखद सरप्राइज के लिए अपनी योजनाओं में थोड़ा लचीलापन रखें।",
+          "love": "साथ में हंसी-मजाक आपकी शाम में एक नई ताजगी भर देगा।",
+          "career": "आने वाले साल के लिए नए और क्रिएटिव आइडियाज को तुरंत लिख लें।",
+          "health": "आंखों को आराम देने के लिए दिन भर में स्क्रीन से छोटे-छोटे ब्रेक लेते रहें।"
         },
         "bn": {
           "name": "মিথুন",
           "color": "হলুদ",
-          "summary": "কৌতূহল আজ সুন্দর কথাবার্তা ও কাজের নতুন ধারণার জন্ম দেবে। পরিকল্পনায় হালকা পরিবর্তন এলে মন খোলা রাখুন।",
-          "love": "হালকা খুনসুটি ও মজার কথা আপনার কাছের সম্পর্কগুলোর পরিবেশ ফুরফুরে রাখবে।",
-          "career": "হঠাৎ মাথায় আসা ভালো ধারণাগুলো লিখে রাখুন, যাতে পরের সপ্তাহে সেগুলো কাজে লাগাতে পারেন।",
-          "health": "চোখ ও কাঁধকে বিশ্রাম দিতে কাজের মাঝে মাঝে স্ক্রিন থেকে ছোট বিরতি নিন।"
+          "summary": "আপনার স্বাভাবিক কৌতূহল আজ হালকা মেজাজের আড্ডা জমিয়ে তুলবে। সুন্দর চমকগুলোকে স্বাগত জানাতে আপনার পরিকল্পনায় কিছুটা নমনীয়তা রাখুন।",
+          "love": "একসাথে হাসিখুশি সময় কাটানো আপনার সন্ধ্যাকে সতেজ করে তুলবে।",
+          "career": "আগামী বছরের জন্য নতুন ও সৃজনশীল ধারণাগুলো মাথায় থাকতেই টুকে রাখুন।",
+          "health": "চোখকে বিশ্রাম দিতে সারাদিন কাজের ফাঁকে স্ক্রিন থেকে ছোট বিরতি নিন।"
         },
         "or": {
           "name": "ମିଥୁନ",
           "color": "ହଳଦିଆ",
-          "summary": "ଜିଜ୍ଞାସା ଭଲ କଥାବାର୍ତ୍ତା ଏବଂ ନୂତନ ଚିନ୍ତାଧାରା ଆଣିବ। ଯୋଜନାରେ ପରିବର୍ତ୍ତନ ଆସିଲେ ମଧ୍ୟ ମନ ଖୋଲା ରଖନ୍ତୁ।",
-          "love": "ମଜାଳିଆ କଥାବାର୍ତ୍ତା ଆପଣଙ୍କ ସମ୍ପର୍କରେ ଖୁସି ଭରିଦେବ।",
-          "career": "ମନକୁ ଆସୁଥିବା ଭଲ ଚିନ୍ତାଗୁଡ଼ିକୁ ଲିପିବଦ୍ଧ କରନ୍ତୁ ଯାହାଦ୍ୱାରା ଆସନ୍ତା ସପ୍ତାହରେ କାମରେ ଲାଗିବ।",
-          "health": "ଆଖି ଓ କାନ୍ଧକୁ ବିଶ୍ରାମ ଦେବା ପାଇଁ ମଝିରେ ମଝିରେ ସ୍କ୍ରିନରୁ ବିରତି ନିଅନ୍ତୁ।"
+          "summary": "ଆଜି ଆପଣଙ୍କର ଜିଜ୍ଞାସା ହାଲ୍‌କା କଥାବାର୍ତ୍ତା ସୃଷ୍ଟି କରିବ। ଭଲ ଆଶ୍ଚର୍ଯ୍ୟକୁ ସ୍ୱାଗତ କରିବା ପାଇଁ ଆପଣଙ୍କ ଯୋଜନାକୁ ନମନୀୟ ରଖନ୍ତୁ।",
+          "love": "ମିଳିତ ହସ ଆପଣଙ୍କ ସନ୍ଧ୍ୟାକୁ ଏକ ନୂଆ ରଙ୍ଗ ଦେବ।",
+          "career": "ଆସୁଥିବା ବର୍ଷ ପାଇଁ ସୃଜନଶୀଳ ଚିନ୍ତାଧାରାଗୁଡ଼ିକୁ ତୁରନ୍ତ ଲେଖି ରଖନ୍ତୁ।",
+          "health": "ଆଖିକୁ ବିଶ୍ରାମ ଦେବା ପାଇଁ ଦିନସାରା ମୋବାଇଲ୍ ବା କମ୍ପ୍ୟୁଟରଠାରୁ ଛୋଟ ବ୍ରେକ୍ ନିଅନ୍ତୁ।"
         }
       }
     },
@@ -143,42 +143,42 @@
       "symbol": "Crab",
       "luckyColor": "Silver",
       "luckyNumber": 2,
-      "summary": "Cozy moments at home recharge your spirit today. Listen to your intuition when prioritizing your schedule.",
-      "love": "Kind words and attentive listening deepen emotional trust.",
-      "career": "Organize your workspace to create a peaceful mindset for tomorrow.",
-      "health": "Gentle stretching before bed will support deeper rest.",
+      "summary": "Quiet moments at home recharge your spirit today. Trust your gentle instincts when making small everyday choices.",
+      "love": "Express gratitude to someone who always listens to you.",
+      "career": "Collaborate kindly with a teammate to finish a shared task.",
+      "health": "Drink plenty of water and wind down early tonight.",
       "i18n": {
         "en": {
           "name": "Cancer",
           "color": "Silver",
-          "summary": "Cozy moments at home recharge your spirit today. Listen to your intuition when prioritizing your schedule.",
-          "love": "Kind words and attentive listening deepen emotional trust.",
-          "career": "Organize your workspace to create a peaceful mindset for tomorrow.",
-          "health": "Gentle stretching before bed will support deeper rest."
+          "summary": "Quiet moments at home recharge your spirit today. Trust your gentle instincts when making small everyday choices.",
+          "love": "Express gratitude to someone who always listens to you.",
+          "career": "Collaborate kindly with a teammate to finish a shared task.",
+          "health": "Drink plenty of water and wind down early tonight."
         },
         "hi": {
           "name": "कर्क",
           "color": "सिल्वर",
-          "summary": "घर पर बिताए सुकून भरे पल आज आपको फिर से ऊर्जा से भर देंगे। अपने कामों की प्राथमिकता तय करते समय अपने मन की आवाज़ सुनें।",
-          "love": "प्यार भरे शब्द और ध्यान से किसी की बात सुनना भावनात्मक भरोसे को गहरा करता है।",
-          "career": "कल के लिए मन को शांत रखने के लिए आज अपनी काम करने की जगह को व्यवस्थित करें।",
-          "health": "सोने से पहले हल्की स्ट्रेचिंग करने से आपको गहरी और अच्छी नींद आएगी।"
+          "summary": "घर पर बिताए शांत पल आज आपको नई ऊर्जा देंगे। रोजमर्रा के छोटे फैसले लेते समय अपने दिल की आवाज पर भरोसा करें।",
+          "love": "जो हमेशा आपकी बात ध्यान से सुनता है, उसका दिल से शुक्रिया अदा करें।",
+          "career": "किसी साझा काम को पूरा करने के लिए सहकर्मी के साथ प्यार से मिलकर काम करें।",
+          "health": "खूब पानी पिएं और आज रात जल्दी आराम करने की कोशिश करें।"
         },
         "bn": {
           "name": "কর্কট",
           "color": "রুপালি",
-          "summary": "ঘরে কাটানো আরামদায়ক সময় আজ আপনার মনকে সতেজ করে তুলবে। কাজের তালিকা সাজানোর সময় নিজের মনের কথা শুনুন।",
-          "love": "মিষ্টি কথা ও মনোযোগ দিয়ে অন্যের কথা শোনা সম্পর্কের আবেগ ও বিশ্বাস আরও গভীর করবে।",
-          "career": "আগামীকালের শান্তিপূর্ণ কাজের পরিবেশের জন্য আপনার কাজের জায়গাটি গুছিয়ে রাখুন।",
-          "health": "ঘুমানোর আগে হালকা ব্যায়াম বা স্ট্রেচিং করলে আপনার ঘুম বেশ গভীর ও আরামদায়ক হবে।"
+          "summary": "আজ বাড়িতে কাটানো শান্ত মুহূর্তগুলো আপনার মনকে চনমনে করে তুলবে। প্রতিদিনের ছোটখাটো সিদ্ধান্ত নেওয়ার সময় নিজের সহজাত অনুভূতির ওপর ভরসা রাখুন।",
+          "love": "যিনি সবসময় আপনার কথা মন দিয়ে শোনেন, তার প্রতি কৃতজ্ঞতা প্রকাশ করুন।",
+          "career": "একটি যৌথ কাজ শেষ করতে সহকর্মীর সাথে আন্তরিকভাবে সহযোগিতা করুন।",
+          "health": "প্রচুর পানি পান করুন এবং আজ রাতে তাড়াতাড়ি বিশ্রাম নিতে যান।"
         },
         "or": {
           "name": "କର୍କଟ",
           "color": "ରୂପେଲି",
-          "summary": "ଘରେ ବିତାଇଥିବା ଶାନ୍ତକ୍ଷଣ ଆଜି ଆପଣଙ୍କ ମନକୁ ଶକ୍ତି ଦେବ। ନିଜ କାମର ତାଲିକା ପ୍ରସ୍ତୁତ କରିବା ସମୟରେ ନିଜ ଅନ୍ତର୍ଜ୍ଞାନର ଶୁଣନ୍ତୁ।",
-          "love": "ଭଲ କଥା ଏବଂ ଧ୍ୟାନ ଦେଇ ଶୁଣିବା ଦ୍ୱାରା ଭାବପ୍ରବଣ ବିଶ୍ୱାସ ଗଭୀର ହେବ।",
-          "career": "କାମ ଜାଗାକୁ ସଜାଡ଼ି ରଖନ୍ତୁ ଯାହାଦ୍ୱାରା ଆସନ୍ତାକାଲି ପାଇଁ ମନ ଶାନ୍ତ ରହିବ।",
-          "health": "ଶୋଇବା ପୂର୍ବରୁ ହାଲୁକା ଷ୍ଟ୍ରେଚିଂ କରିବା ଦ୍ୱାରା ଗଭୀର ନିଦ ହେବ।"
+          "summary": "ଘରେ ଶାନ୍ତ ସମୟ ଆଜି ଆପଣଙ୍କୁ ଶକ୍ତି ଦେବ। ପ୍ରତିଦିନର ଛୋଟ ନିଷ୍ପତ୍ତି ନେବାବେଳେ ଆପଣଙ୍କ ମନର କଥା ଶୁଣନ୍ତୁ।",
+          "love": "ଯିଏ ସବୁବେଳେ ଆପଣଙ୍କ କଥା ଶୁଣେ, ତାଙ୍କ ପ୍ରତି କୃତଜ୍ଞତା ଜଣାନ୍ତୁ।",
+          "career": "ଏକାଠି କାମ ଶେଷ କରିବା ପାଇଁ ସାଥୀଙ୍କ ସହିତ ଭଲ ବ୍ୟବହାର କରନ୍ତୁ।",
+          "health": "ପର୍ଯ୍ୟାପ୍ତ ପାଣି ପିଅନ୍ତୁ ଏବଂ ଆଜି ରାତିରେ ଶୀଘ୍ର ଶୋଇବାକୁ ଯାଆନ୍ତୁ।"
         }
       }
     },
@@ -188,42 +188,42 @@
       "symbol": "Lion",
       "luckyColor": "Gold",
       "luckyNumber": 1,
-      "summary": "Your natural warmth brightens the room and encourages others. Share credit generously and enjoy the goodwill around you.",
-      "love": "Plan a lighthearted activity that makes you both laugh.",
-      "career": "A creative suggestion you offer gets positive attention from peers.",
-      "health": "Keep your posture tall and take a few deep breaths midday.",
+      "summary": "Your warm energy brightens every room you enter today. Lead with generosity and enjoy cheerful company.",
+      "love": "Plan a thoughtful gesture that shows how much you care.",
+      "career": "Take pride in a small milestone you reached recently.",
+      "health": "Step outside for a few minutes of fresh air and sunlight.",
       "i18n": {
         "en": {
           "name": "Leo",
           "color": "Gold",
-          "summary": "Your natural warmth brightens the room and encourages others. Share credit generously and enjoy the goodwill around you.",
-          "love": "Plan a lighthearted activity that makes you both laugh.",
-          "career": "A creative suggestion you offer gets positive attention from peers.",
-          "health": "Keep your posture tall and take a few deep breaths midday."
+          "summary": "Your warm energy brightens every room you enter today. Lead with generosity and enjoy cheerful company.",
+          "love": "Plan a thoughtful gesture that shows how much you care.",
+          "career": "Take pride in a small milestone you reached recently.",
+          "health": "Step outside for a few minutes of fresh air and sunlight."
         },
         "hi": {
           "name": "सिंह",
           "color": "सुनहरा",
-          "summary": "आपका मिलनसार स्वभाव माहौल को खुशनुमा बना देगा और दूसरों का हौसला बढ़ाएगा। सफलता का श्रेय दिल खोलकर बांटें और आसपास के सकारात्मक माहौल का आनंद लें।",
-          "love": "कोई हल्का-फुल्का कार्यक्रम बनाएं जिससे आप दोनों खुलकर हंस सकें।",
-          "career": "आपका दिया हुआ कोई रचनात्मक सुझाव साथियों का सकारात्मक ध्यान खींचेगा।",
-          "health": "सीधे बैठने-खड़े होने का ध्यान रखें और दोपहर में कुछ गहरी सांसें लें।"
+          "summary": "आपकी सकारात्मक ऊर्जा आज हर जगह रौनक ला देगी। उदारता से आगे बढ़ें और खुशमिजाज लोगों की संगति का आनंद लें।",
+          "love": "कुछ ऐसा खास करने की सोचें जिससे पता चले कि आप उनकी कितनी परवाह करते हैं।",
+          "career": "हाल ही में मिली अपनी किसी छोटी उपलब्धि पर गर्व महसूस करें।",
+          "health": "ताजी हवा और धूप के लिए कुछ मिनट बाहर टहलकर आएं।"
         },
         "bn": {
           "name": "সিংহ",
           "color": "সোনালি",
-          "summary": "আপনার স্বাভাবিক উষ্ণতা চারপাশ উজ্জ্বল করবে এবং অন্যদের উৎসাহিত করবে। উদারভাবে কাজের কৃতিত্ব সবার সাথে ভাগ করে নিন এবং চারপাশের শুভকামনা উপভোগ করুন।",
-          "love": "হালকা কোনো কাজের পরিকল্পনা করুন যা আপনাদের দুজনকেই হাসিখুশি রাখবে।",
-          "career": "আপনার দেওয়া একটি সৃজনশীল পরামর্শ সহকর্মীদের কাছে ইতিবাচক প্রশংসা পাবে।",
-          "health": "মেরুদণ্ড সোজা রেখে বসুন বা দাঁড়ান এবং দুপুরের দিকে কয়েকবার গভীর শ্বাস নিন।"
+          "summary": "আপনার প্রাণবন্ত উপস্থিতি আজ যেখানেই যাবেন সেখানেই উজ্জ্বলতা ছড়াবে। উদার মনোভাব নিয়ে এগিয়ে চলুন এবং আনন্দময় সঙ্গ উপভোগ করুন।",
+          "love": "আপনি কতটা যত্নশীল তা বোঝাতে সুন্দর ও ভাবনাচিন্তা করা কোনো উদ্যোগ নিন।",
+          "career": "সম্প্রতি আপনি যে ছোট সাফল্যটি অর্জন করেছেন, তা নিয়ে গর্ববোধ করুন।",
+          "health": "কয়েক মিনিটের জন্য বাইরে গিয়ে খোলা বাতাস ও রোদ গায়ে লাগান।"
         },
         "or": {
           "name": "ସିଂହ",
           "color": "ସୁନା",
-          "summary": "ଆପଣଙ୍କର ସ୍ୱାଭାବିକ ପଣପଣିଆ ଚାରିପାଖର ପରିବେଶକୁ ଉଜ୍ଜ୍ୱଳ କରିବ ଏବଂ ଅନ୍ୟମାନଙ୍କୁ ପ୍ରେରଣା ଦେବ। ସମସ୍ତଙ୍କ ସହ ମିଶି କାମ କରନ୍ତୁ ଏବଂ ଚାରିପାଖର ଭଲ ପରିବେଶକୁ ଉପଭୋଗ କରନ୍ତୁ।",
-          "love": "କିଛି ମଜାଳିଆ କାମର ଯୋଜନା କରନ୍ତୁ ଯାହା ଉଭୟଙ୍କୁ ହସାଇବ।",
-          "career": "ଆପଣ ଦେଇଥିବା ଏକ ସୃଜନଶୀଳ ପରାମର୍ଶ ସହକର୍ମୀଙ୍କ ଦୃଷ୍ଟି ଆକର୍ଷଣ କରିବ।",
-          "health": "ମେରୁଦଣ୍ଡ ସିଧା ରଖନ୍ତୁ ଏବଂ ଦିନ ମଧ୍ୟଭାଗରେ କିଛି ଗଭୀର ନିଶ୍ୱାସ ନିଅନ୍ତୁ।"
+          "summary": "ଆଜି ଆପଣଙ୍କର ଉଷ୍ମ ଶକ୍ତି ଆପଣ ପ୍ରବେଶ କରୁଥିବା ପ୍ରତ୍ୟେକ କୋଠରୀକୁ ଉଜ୍ଜ୍ୱଳ କରିବ। ଉଦାରତା ସହିତ ଆଗକୁ ବଢ଼ନ୍ତୁ ଏବଂ ଖୁସିର ସାଙ୍ଗସାଥୀଙ୍କୁ ଉପଭୋଗ କରନ୍ତୁ।",
+          "love": "ଆପଣ କେତେ ଯତ୍ନ ନିଅନ୍ତି ତାହା ଦର୍ଶାଉଥିବା ଏକ ଭଲ କାର୍ଯ୍ୟର ଯୋଜନା କରନ୍ତୁ।",
+          "career": "ସମ୍ପ୍ରତି ହାସଲ କରିଥିବା ଏକ ଛୋଟ ସଫଳତା ପାଇଁ ଗର୍ବ ଅନୁଭବ କରନ୍ତୁ।",
+          "health": "କିଛି ମିନିଟ୍ ପାଇଁ ତାଜା ପବନ ଏବଂ ସୂର୍ଯ୍ୟକିରଣ ପାଇଁ ବାହାରକୁ ଯାଆନ୍ତୁ।"
         }
       }
     },
@@ -233,42 +233,42 @@
       "symbol": "Maiden",
       "luckyColor": "Blue",
       "luckyNumber": 4,
-      "summary": "Quiet focus helps you sort out details effortlessly today. Leave a little room in your routine for unexpected joy.",
-      "love": "Let go of minor nitpicks and enjoy the present moment together.",
-      "career": "Checking your calendar now saves time later this week.",
-      "health": "Herbal tea and a steady pace keep your energy balanced.",
+      "summary": "A tidy schedule leaves plenty of room for genuine relaxation today. Let minor details go and focus on what feels meaningful.",
+      "love": "Listen patiently to understand a loved one's point of view.",
+      "career": "Double-check an important message before sending it out.",
+      "health": "Practice slow, deep breathing for five calm minutes.",
       "i18n": {
         "en": {
           "name": "Virgo",
           "color": "Blue",
-          "summary": "Quiet focus helps you sort out details effortlessly today. Leave a little room in your routine for unexpected joy.",
-          "love": "Let go of minor nitpicks and enjoy the present moment together.",
-          "career": "Checking your calendar now saves time later this week.",
-          "health": "Herbal tea and a steady pace keep your energy balanced."
+          "summary": "A tidy schedule leaves plenty of room for genuine relaxation today. Let minor details go and focus on what feels meaningful.",
+          "love": "Listen patiently to understand a loved one's point of view.",
+          "career": "Double-check an important message before sending it out.",
+          "health": "Practice slow, deep breathing for five calm minutes."
         },
         "hi": {
           "name": "कन्या",
           "color": "नीला",
-          "summary": "शांत मन और एकाग्रता से आप आज बारीक कामों को भी आसानी से सुलझा लेंगे। अपनी दिनचर्या में अचानक मिलने वाली खुशियों के लिए भी थोड़ी जगह रखें।",
-          "love": "छोटी-छोटी कमियां निकालना छोड़ें और साथ में इस पल का आनंद लें।",
-          "career": "अभी अपना कैलेंडर देख लेने से इस हफ्ते आगे आपका काफी समय बचेगा।",
-          "health": "हर्बल चाय और आराम से काम करने की रफ़्तार आपकी ऊर्जा को संतुलित रखेगी।"
+          "summary": "सही टाइम-टेबल होने से आज आपको आराम करने का पूरा समय मिलेगा। छोटी-मोटी बातों को छोड़कर उन चीजों पर ध्यान दें जो सच में मायने रखती हैं।",
+          "love": "अपने किसी करीबी की बात समझने के लिए धैर्य से उनकी बात सुनें।",
+          "career": "कोई भी जरूरी मैसेज भेजने से पहले उसे दो बार ध्यान से पढ़ लें।",
+          "health": "पांच मिनट तक शांत बैठकर धीरे-धीरे गहरी सांस लेने का अभ्यास करें।"
         },
         "bn": {
           "name": "কন্যা",
           "color": "নীল",
-          "summary": "নিরিবিলি মনোযোগ আজ আপনাকে অনায়াসে খুঁটিনাটি বিষয়গুলো গুছিয়ে নিতে সাহায্য করবে। অপ্রত্যাশিত আনন্দের জন্য নিজের রুটিনে একটু সময় রাখুন।",
-          "love": "ছোটখাটো খুঁত ধরা ছেড়ে দিয়ে একসাথে বর্তমান মুহূর্তটা উপভোগ করুন।",
-          "career": "এখনই ক্যালেন্ডার বা সময়সূচি দেখে নিলে এই সপ্তাহের পরের দিনগুলোতে সময় বাঁচবে।",
-          "health": "হার্বাল চা এবং কাজের স্থির গতি আপনার শরীরের শক্তিকে ভারসাম্যে রাখবে।"
+          "summary": "গুছানো রুটিন আজ আপনাকে মন খুলে বিশ্রাম নেওয়ার যথেষ্ট সুযোগ দেবে। ছোটখাটো বিষয় নিয়ে চিন্তা বাদ দিয়ে অর্থবহ কাজে মন দিন।",
+          "love": "প্রিয়জনের দৃষ্টিভঙ্গি বুঝতে ধৈর্য ধরে তার কথা শুনুন।",
+          "career": "একটি গুরুত্বপূর্ণ বার্তা পাঠানোর আগে ভালো করে আরেকবার দেখে নিন।",
+          "health": "শান্ত হয়ে পাঁচ মিনিট ধরে ধীরে ধীরে গভীর শ্বাস নেওয়ার অনুশীলন করুন।"
         },
         "or": {
           "name": "କନ୍ୟା",
           "color": "ନୀଳ",
-          "summary": "ନିରବ ଏକାଗ୍ରତା ଆଜି ଆପଣଙ୍କୁ ଛୋଟ ଛୋଟ କାମଗୁଡ଼ିକୁ ସହଜରେ ସମାପ୍ତ କରିବାରେ ସାହାଯ୍ୟ କରିବ। ଦିନଚର୍ଯ୍ୟାରେ ଅପ୍ରତ୍ୟାଶିତ ଖୁସି ପାଇଁ କିଛି ସମୟ ରଖନ୍ତୁ।",
-          "love": "ଛୋଟ ଜିନିଷକୁ ଅଣଦେଖା କରନ୍ତୁ ଏବଂ ଏକାଠି ମିଶି ବର୍ତ୍ତମାନର ସମୟକୁ ଉପଭୋଗ କରନ୍ତୁ।",
-          "career": "ବର୍ତ୍ତମାନ କ୍ୟାଲେଣ୍ଡର ଯାଞ୍ଚ କରିବା ଦ୍ୱାରା ଏହି ସପ୍ତାହର ପରେ ସମୟ ବଞ୍ଚିବ।",
-          "health": "ହର୍ବାଲ୍ ଚା' ଏବଂ ସଠିକ୍ ଗତି ଆପଣଙ୍କ ଶକ୍ତିକୁ ସନ୍ତୁଳିତ ରଖିବ।"
+          "summary": "ଏକ ପରିଷ୍କାର ସୂଚୀ ଆଜି ପ୍ରକୃତ ବିଶ୍ରାମ ପାଇଁ ପ୍ରଚୁର ସ୍ଥାନ ଛାଡ଼ିବ। ସାମାନ୍ୟ ଜିନିଷଗୁଡ଼ିକୁ ଭୁଲିଯାଆନ୍ତୁ ଏବଂ ଯାହା ଅର୍ଥପୂର୍ଣ୍ଣ ଅଟେ ତାହା ଉପରେ ଧ୍ୟାନ ଦିଅନ୍ତୁ।",
+          "love": "ପ୍ରିୟଜନଙ୍କ ଦୃଷ୍ଟିକୋଣକୁ ବୁଝିବା ପାଇଁ ଧୈର୍ଯ୍ୟର ସହିତ ଶୁଣନ୍ତୁ।",
+          "career": "ପଠାଇବା ପୂର୍ବରୁ ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ବାର୍ତ୍ତାକୁ ଦୁଇଥର ଯାଞ୍ଚ କରନ୍ତୁ।",
+          "health": "ପାଞ୍ଚ ମିନିଟ୍ ପାଇଁ ଧୀରେ ଏବଂ ଗଭୀର ନିଶ୍ୱାସ ନେବାର ଅଭ୍ୟାସ କରନ୍ତୁ।"
         }
       }
     },
@@ -278,42 +278,42 @@
       "symbol": "Scales",
       "luckyColor": "Pink",
       "luckyNumber": 7,
-      "summary": "Harmony comes easily when you balance giving and receiving. A fair compromise brings relief to everyone involved.",
-      "love": "Express your feelings honestly with a gentle, open heart.",
-      "career": "Collaboration flows smoothly when you invite others' viewpoints.",
-      "health": "Spend ten quiet minutes listening to calming music.",
+      "summary": "Harmony comes naturally when you balance tasks with rest today. Surround yourself with pleasant music and calm spaces.",
+      "love": "A sweet memory brings an unexpected smile to your face.",
+      "career": "Keep communication polite and clear during end-of-day wrap-ups.",
+      "health": "Check your posture while sitting to keep your back comfortable.",
       "i18n": {
         "en": {
           "name": "Libra",
           "color": "Pink",
-          "summary": "Harmony comes easily when you balance giving and receiving. A fair compromise brings relief to everyone involved.",
-          "love": "Express your feelings honestly with a gentle, open heart.",
-          "career": "Collaboration flows smoothly when you invite others' viewpoints.",
-          "health": "Spend ten quiet minutes listening to calming music."
+          "summary": "Harmony comes naturally when you balance tasks with rest today. Surround yourself with pleasant music and calm spaces.",
+          "love": "A sweet memory brings an unexpected smile to your face.",
+          "career": "Keep communication polite and clear during end-of-day wrap-ups.",
+          "health": "Check your posture while sitting to keep your back comfortable."
         },
         "hi": {
           "name": "तुला",
           "color": "गुलाबी",
-          "summary": "जब आप देने और लेने के बीच संतुलन बनाते हैं, तो तालमेल आसानी से बैठ जाता है। एक सही समझौता सभी जुड़े लोगों को राहत पहुंचाएगा।",
-          "love": "नरमी और खुले दिल से अपनी भावनाएं ईमानदारी से ज़ाहिर करें।",
-          "career": "जब आप दूसरों के विचार भी सुनते हैं, तो मिलकर काम करना आसान हो जाता है।",
-          "health": "दस मिनट शांत बैठकर सुकून देने वाला संगीत सुनें।"
+          "summary": "आज काम और आराम के बीच संतुलन बनाने से मन शांत रहेगा। मधुर संगीत और सुकून भरी जगहों के बीच समय बिताएं।",
+          "love": "कोई प्यारी याद अचानक आपके चेहरे पर मुस्कान ले आएगी।",
+          "career": "दिन के आखिर में काम समेटते समय अपनी बातचीत विनम्र और साफ रखें।",
+          "health": "पीठ को आरामदायक रखने के लिए बैठते समय अपने पोस्चर पर ध्यान दें।"
         },
         "bn": {
           "name": "তুলা",
           "color": "গোলাপি",
-          "summary": "দেওয়া ও নেওয়ার মধ্যে ভারসাম্য রাখলে সহজেই শান্তি বজায় থাকবে। একটি ন্যায্য সমঝোতা সংশ্লিষ্ট সবার জন্যই স্বস্তি নিয়ে আসবে।",
-          "love": "নরম ও খোলা মন নিয়ে সততার সাথে আপনার অনুভূতি প্রকাশ করুন।",
-          "career": "অন্যদের মতামতকে গুরুত্ব দিলে দলগত কাজ খুব সুন্দরভাবে এগিয়ে যাবে।",
-          "health": "নিরিবিলিতে দশ মিনিট শান্ত ও মধুর গান শুনুন।"
+          "summary": "আজ কাজ ও বিশ্রামের মধ্যে ভারসাম্য রাখলে মনে স্বাভাবিকভাবেই প্রশান্তি আসবে। মিষ্টি সুর আর শান্ত পরিবেশের মাঝে নিজেকে রাখুন।",
+          "love": "একটি মিষ্টি স্মৃতি অজান্তেই আপনার মুখে হাসি ফুটিয়ে তুলবে।",
+          "career": "দিনের শেষের কাজগুলো গুছিয়ে নেওয়ার সময় সবার সাথে মার্জিত ও স্পষ্ট যোগাযোগ বজায় রাখুন।",
+          "health": "পিঠ আরামদায়ক রাখতে বসার সময় আপনার বসার ভঙ্গি ঠিক আছে কিনা খেয়াল করুন।"
         },
         "or": {
           "name": "ତୁଳା",
           "color": "ଗୋଲାପୀ",
-          "summary": "ଦେବା ଏବଂ ନେବା ଭିତରେ ସନ୍ତୁଳନ ରଖିଲେ ସହଜରେ ମେଳ ରହିବ। ଏକ ସଠିକ୍ ବୁଝାମଣା ସମସ୍ତଙ୍କୁ ଆଶ୍ୱସ୍ତି ଦେବ।",
-          "love": "ମନ ଖୋଲି ନିଜର ଭାବନାକୁ ଭଲ ଭାବରେ ପ୍ରକାଶ କରନ୍ତୁ।",
-          "career": "ଅନ୍ୟମାନଙ୍କ ମତାମତ ଗ୍ରହଣ କଲେ ମିଳିତ କାମ ସହଜରେ ହୋଇଥାଏ।",
-          "health": "ଶାନ୍ତ ସଙ୍ଗୀତ ଶୁଣିବା ପାଇଁ ଦଶ ମିନିଟ୍ ନିରବରେ ବିତାନ୍ତୁ।"
+          "summary": "ଯତବେଳେ ଆପଣ କାମ ଏବଂ ବିଶ୍ରାମ ମଧ୍ୟରେ ସନ୍ତୁଳନ ରକ୍ଷା କରନ୍ତି ସେତେବେଳେ ସମନ୍ୱୟ ପ୍ରାକୃତିକ ଭାବରେ ଆସେ। ଆପଣଙ୍କୁ ଚାରିପାଖରେ ସୁନ୍ଦର ସଙ୍ଗୀତ ଏବଂ ଶାନ୍ତ ସ୍ଥାନ ରଖନ୍ତୁ।",
+          "love": "ଏକ ମଧୁର ସ୍ମୃତି ଆପଣଙ୍କ ମୁହଁରେ ଅପ୍ରତ୍ୟାଶିତ ହସ ଆଣିବ।",
+          "career": "ଦିନ ଶେଷର କାମ ସମୟରେ କଥାବାର୍ତ୍ତାକୁ ନମ୍ର ଏବଂ ସ୍ପଷ୍ଟ ରଖନ୍ତୁ।",
+          "health": "ଆପଣଙ୍କ ପିଠିକୁ ଆରାମଦାୟକ ରଖିବା ପାଇଁ ବସିବା ସମୟରେ ଭଙ୍ଗୀ (Posture) ଯାଞ୍ଚ କରନ୍ତୁ।"
         }
       }
     },
@@ -321,44 +321,44 @@
       "name": "Scorpio",
       "hindi": "वृश्चिक",
       "symbol": "Scorpion",
-      "luckyColor": "Maroon",
+      "luckyColor": "Purple",
       "luckyNumber": 9,
-      "summary": "Focused determination helps you finish something meaningful today. Keep your goals private while quietly building momentum.",
-      "love": "A sincere, quiet moment speaks louder than grand gestures.",
-      "career": "Double-check important messages to keep communication crystal clear.",
-      "health": "Unwind in the evening with warm water and slow breathing.",
+      "summary": "Quiet focus helps you glide through the day smoothly. Embrace a peaceful mindset and let small worries fade away.",
+      "love": "Be open about your feelings in a gentle and reassuring way.",
+      "career": "Tie up loose ends steadily without feeling the need to rush.",
+      "health": "Go for a brisk evening walk to clear your head.",
       "i18n": {
         "en": {
           "name": "Scorpio",
-          "color": "Maroon",
-          "summary": "Focused determination helps you finish something meaningful today. Keep your goals private while quietly building momentum.",
-          "love": "A sincere, quiet moment speaks louder than grand gestures.",
-          "career": "Double-check important messages to keep communication crystal clear.",
-          "health": "Unwind in the evening with warm water and slow breathing."
+          "color": "Purple",
+          "summary": "Quiet focus helps you glide through the day smoothly. Embrace a peaceful mindset and let small worries fade away.",
+          "love": "Be open about your feelings in a gentle and reassuring way.",
+          "career": "Tie up loose ends steadily without feeling the need to rush.",
+          "health": "Go for a brisk evening walk to clear your head."
         },
         "hi": {
           "name": "वृश्चिक",
-          "color": "मैरून",
-          "summary": "पक्का इरादा और एकाग्रता आज आपको कोई सार्थक काम पूरा करने में मदद करेगी। चुपचाप आगे बढ़ते हुए अपने लक्ष्यों को अभी गोपनीय रखें।",
-          "love": "सच्चे दिल से बिताया एक शांत पल बड़े दिखावों से कहीं ज़्यादा असरदार होता है।",
-          "career": "बातचीत एकदम साफ रखने के लिए ज़रूरी संदेशों को दो बार जांच लें।",
-          "health": "शाम को गुनगुने पानी और धीमी सांसों के साथ खुद को आराम दें।"
+          "color": "बैंगनी",
+          "summary": "शांत रहकर ध्यान लगाने से आज आपका दिन आसानी से निकल जाएगा। मन को शांत रखें और छोटी-छोटी चिंताओं को दूर होने दें।",
+          "love": "प्यार और भरोसे के साथ अपनी भावनाएं खुलकर जाहिर करें।",
+          "career": "बिना किसी जल्दबाजी के आराम से अपने अधूरे काम पूरे करें।",
+          "health": "मन को तरोताजा करने के लिए शाम को तेज चाल से टहलने जाएं।"
         },
         "bn": {
           "name": "বৃশ্চিক",
-          "color": "মেরুন",
-          "summary": "দৃঢ় মনোযোগ আজ আপনাকে অর্থবহ কোনো কাজ শেষ করতে সাহায্য করবে। নীরবে কাজের গতি বাড়ানোর সময় আপনার লক্ষ্যগুলো নিজের কাছেই রাখুন।",
-          "love": "বড় কোনো আয়োজনের চেয়ে আন্তরিক ও শান্ত একটি মুহূর্ত ভালোবাসা প্রকাশে বেশি কার্যকর হবে।",
-          "career": "যোগাযোগ একদম স্পষ্ট রাখতে গুরুত্বপূর্ণ বার্তাগুলো পাঠানোর আগে দুবার যাচাই করে নিন।",
-          "health": "সন্ধ্যায় কুসুম গরম পানি ও ধীর শ্বাস-প্রশ্বাসের মাধ্যমে শরীর ও মনকে শিথিল করুন।"
+          "color": "বেগুনি",
+          "summary": "নিরিবিলি মনোযোগ আজ আপনাকে সারাদিন নির্বিঘ্নে কাজ করতে সাহায্য করবে। শান্ত মানসিকতা ধরে রাখুন এবং ছোটখাটো দুশ্চিন্তা দূরে সরিয়ে দিন।",
+          "love": "নম্র ও আশ্বস্ত করার মতো ভঙ্গিতে নিজের অনুভূতিগুলো খোলাখুলি প্রকাশ করুন।",
+          "career": "তাড়াহুড়ো না করে ধীরস্থিরভাবে অসম্পূর্ণ কাজগুলো শেষ করুন।",
+          "health": "মন হালকা করতে সন্ধ্যায় দ্রুত পায়ে কিছুক্ষণ হাঁটাহাঁটি করুন।"
         },
         "or": {
           "name": "ବୃଶ୍ଚିକ",
-          "color": "ମରୁନ୍",
-          "summary": "ଦୃଢ଼ ସଂକଳ୍ପ ଆଜି ଆପଣଙ୍କୁ ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କାମ ଶେଷ କରିବାରେ ସାହାଯ୍ୟ କରିବ। ନିଜର ଲକ୍ଷ୍ୟକୁ ଗୋପନ ରଖି ନୀରବରେ ଆଗକୁ ବଢ଼ନ୍ତୁ।",
-          "love": "ଏକ ଆନ୍ତରିକ, ଶାନ୍ତ ମୁହୂର୍ତ୍ତ ବଡ଼ କଥା ଅପେକ୍ଷା ଅଧିକ ପ୍ରଭାବ ପକାଇବ।",
-          "career": "ଯୋଗାଯୋଗକୁ ସମ୍ପୂର୍ଣ୍ଣ ସ୍ପଷ୍ଟ ରଖିବା ପାଇଁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ବାର୍ତ୍ତାଗୁଡ଼ିକୁ ଦୁଇଥର ଯାଞ୍ଚ କରନ୍ତୁ।",
-          "health": "ସନ୍ଧ୍ୟାରେ ଉଷୁମ ପାଣିରେ ଗାଧୋଇ ଏବଂ ଧୀରେ ନିଶ୍ୱାସ ନେଇ ମନକୁ ଶାନ୍ତ କରନ୍ତୁ।"
+          "color": "ବାغେରୀ",
+          "summary": "ଶାନ୍ତ ଏକାଗ୍ରତା ଆପଣଙ୍କୁ ଦିନଟିକୁ ସହଜରେ ଅତିବାହିତ କରିବାରେ ସାହାଯ୍ୟ କରିବ। ଏକ ଶାନ୍ତ ମାନସିକତା ଗ୍ରହଣ କରନ୍ତୁ ଏବଂ ଛୋଟ ଚିନ୍ତାଗୁଡ଼ିକୁ ଦୂରେଇ ଦିଅନ୍ତୁ।",
+          "love": "ନମ୍ର ଏବଂ ଆଶ୍ୱାସନାଦାୟକ ଭାବରେ ଆପଣଙ୍କ ଭାବନା ପ୍ରକାଶ କରନ୍ତୁ।",
+          "career": "हत୍‌ଉତ୍ସାହିତ ନହୋଇ ସହଜରେ କାମଗୁଡ଼ିକୁ ଶେଷ କରନ୍ତୁ।",
+          "health": "ମନକୁ ସତେଜ କରିବା ପାଇଁ ସନ୍ଧ୍ୟାରେ ଏକ ଦ୍ରୁତ ଚାଲିବାକୁ ଯାଆନ୍ତୁ।"
         }
       }
     },
@@ -366,44 +366,44 @@
       "name": "Sagittarius",
       "hindi": "धनु",
       "symbol": "Archer",
-      "luckyColor": "Purple",
+      "luckyColor": "Orange",
       "luckyNumber": 8,
-      "summary": "Optimism opens doors to cheerful encounters and fresh perspectives. Stay grounded in what you can realistically complete today.",
-      "love": "Share a favorite memory or dream to spark connection.",
-      "career": "Learning a quick tip from a colleague makes a task easier.",
-      "health": "Move your body in a way that feels fun, not forced.",
+      "summary": "An optimistic outlook makes today feel bright and effortless. Explore a new recipe, book, or cheerful conversation.",
+      "love": "Share an inspiring hope or dream with someone close to you.",
+      "career": "Stay open to learning a handy new trick from a colleague.",
+      "health": "Keep your energy steady with a light, wholesome snack.",
       "i18n": {
         "en": {
           "name": "Sagittarius",
-          "color": "Purple",
-          "summary": "Optimism opens doors to cheerful encounters and fresh perspectives. Stay grounded in what you can realistically complete today.",
-          "love": "Share a favorite memory or dream to spark connection.",
-          "career": "Learning a quick tip from a colleague makes a task easier.",
-          "health": "Move your body in a way that feels fun, not forced."
+          "color": "Orange",
+          "summary": "An optimistic outlook makes today feel bright and effortless. Explore a new recipe, book, or cheerful conversation.",
+          "love": "Share an inspiring hope or dream with someone close to you.",
+          "career": "Stay open to learning a handy new trick from a colleague.",
+          "health": "Keep your energy steady with a light, wholesome snack."
         },
         "hi": {
           "name": "धनु",
-          "color": "बैंगनी",
-          "summary": "सकारात्मक सोच से आज खुशनुमा मुलाकातों और नए नज़रिए के रास्ते खुलेंगे। आज वही काम हाथ में लें जिन्हें आप सच में पूरा कर सकते हैं।",
-          "love": "अपना जुड़ाव बढ़ाने के लिए कोई पसंदीदा याद या सपना साझा करें।",
-          "career": "किसी सहकर्मी से सीखा गया एक छोटा सा तरीका आपके काम को आसान बना देगा।",
-          "health": "शरीर को ऐसा व्यायाम या हरकत दें जिसमें मज़ा आए, न कि वह बोझ लगे।"
+          "color": "नारंगी",
+          "summary": "सकारात्मक सोच आज के दिन को खुशनुमा और आसान बना देगी। कोई नई रेसिपी, किताब या मजेदार बातचीत का आनंद लें।",
+          "love": "अपने किसी करीबी के साथ अपनी कोई उम्मीद या सपना साझा करें।",
+          "career": "किसी सहकर्मी से काम का कोई नया और आसान तरीका सीखने के लिए तैयार रहें।",
+          "health": "ऊर्जा बनाए रखने के लिए हल्का और पौष्टिक नाश्ता लें।"
         },
         "bn": {
           "name": "ধনু",
-          "color": "বেগুনি",
-          "summary": "আশাবাদী মনোভাব আজ আনন্দময় সাক্ষাৎ এবং নতুন দৃষ্টিভঙ্গির দরজা খুলে দেবে। আজ বাস্তবিকভাবে যতটুকু শেষ করা সম্ভব, তার মধ্যেই নিজেকে স্থির রাখুন।",
-          "love": "সম্পর্কে উষ্ণতা বাড়াতে প্রিয় কোনো স্মৃতি বা স্বপ্নের কথা ভাগ করে নিন।",
-          "career": "একজন সহকর্মীর কাছ থেকে ছোট কোনো কৌশল শিখে নিলে আপনার কাজটি অনেক সহজ হয়ে যাবে।",
-          "health": "এমনভাবে শরীরচর্চা বা নড়াচড়া করুন যাতে আনন্দ পান, জোর করে কিছু করতে যাবেন না।"
+          "color": "কমলা",
+          "summary": "আশাবাদী দৃষ্টিভঙ্গি আজকের দিনটিকে উজ্জ্বল ও সহজ করে তুলবে। নতুন কোনো রেসিপি, বই বা আনন্দদায়ক আড্ডায় মেতে উঠুন।",
+          "love": "কাছের কারও সাথে আপনার অনুপ্রেরণাদায়ক কোনো আশা বা স্বপ্নের কথা শেয়ার করুন।",
+          "career": "কোনো সহকর্মীর কাছ থেকে কাজের নতুন ও সহজ কৌশল শেখার জন্য মন খোলা রাখুন।",
+          "health": "শক্তি ধরে রাখতে হালকা ও স্বাস্থ্যকর নাস্তা খান।"
         },
         "or": {
           "name": "ଧନୁ",
-          "color": "ବାغେରୀ (ବାغେରୀ ରଙ୍ଗ)",
-          "summary": "ଆଶାବାଦୀ ଚିନ୍ତାଧାରା ଆନନ୍ଦଦାୟକ ଭେଟ ଏବଂ ନୂତନ ଦୃଷ୍ଟିକୋଣର ଦ୍ୱାର ଫିଟାଇବ। ଆଜି ଆପଣ ପ୍ରକୃତରେ ଯାହା ଶେଷ କରିପାରିବେ ସେଥିରେ ଧ୍ୟାନ ଦିଅନ୍ତୁ।",
-          "love": "ସମ୍ପର୍କକୁ ଦୃଢ଼ କରିବା ପାଇଁ ଏକ ପ୍ରିୟ ସ୍ମୃତି କିମ୍ବା ସ୍ୱପ୍ନ ସେୟାର କରନ୍ତୁ।",
-          "career": "ଜଣେ ସହକର୍ମୀଙ୍କଠାରୁ ଏକ ସହଜ ଉପାୟ ଶିଖିବା ଦ୍ୱାରା କାମ ସହଜ ହୋଇଯିବ।",
-          "health": "ଶରୀରକୁ ଏପରି ଭାବରେ ଗତି କରାନ୍ତୁ ଯାହା ମଜାଳିଆ ଲାଗିବ, ଜବରଦସ୍ତି ନୁହେଁ।"
+          "color": "କମଳା",
+          "summary": "ଏକ ଆଶାବାଦୀ ଦୃଷ୍ଟିକୋଣ ଆଜି ଦିନଟିକୁ ଉଜ୍ଜ୍ୱଳ ଏବଂ ସହଜ କରିଥାଏ। ଏକ ନୂତନ ରେସିପି, ବହି, କିମ୍ବା ଖୁସିର କଥୋପକଥନ ଅନୁସନ୍ଧାନ କରନ୍ତୁ।",
+          "love": "ଆପଣଙ୍କର ଜଣେ ନିକଟତମ ବ୍ୟକ୍ତିଙ୍କ ସହିତ ଏକ ପ୍ରେରଣାଦାୟକ ଆଶା କିମ୍ବା ସ୍ୱପ୍ନ ବାଣ୍ଟନ୍ତୁ।",
+          "career": "ଜଣେ ସହକର୍ମୀଙ୍କଠାରୁ ଏକ ସହଜ ନୂତନ କୌଶଳ ଶିଖିବା ପାଇଁ ଖୋଲା ମନ ରଖନ୍ତୁ।",
+          "health": "ଏକ ହାଲକା ଏବଂ ପୌଷ୍ଟିକ ଜଳଖିଆ ସହିତ ଆପଣଙ୍କ ଶକ୍ତି ସ୍ଥିର ରଖନ୍ତୁ।"
         }
       }
     },
@@ -413,42 +413,42 @@
       "symbol": "Goat",
       "luckyColor": "Brown",
       "luckyNumber": 4,
-      "summary": "Practical steps lead to steady progress as your season unfolds. Be proud of how patiently you have handled recent duties.",
-      "love": "Dependability and warmth show how much you truly care.",
-      "career": "Setting clear boundaries helps you wrap up work on time.",
-      "health": "Prioritize comfortable shoes and good posture throughout the day.",
+      "summary": "Steady patience pays off as things fall smoothly into place today. Give yourself credit for your quiet effort lately.",
+      "love": "Spend quality, distraction-free time with family or close friends.",
+      "career": "Outline a few realistic, simple goals for next week.",
+      "health": "Drop your shoulders and relax your jaw whenever you pause.",
       "i18n": {
         "en": {
           "name": "Capricorn",
           "color": "Brown",
-          "summary": "Practical steps lead to steady progress as your season unfolds. Be proud of how patiently you have handled recent duties.",
-          "love": "Dependability and warmth show how much you truly care.",
-          "career": "Setting clear boundaries helps you wrap up work on time.",
-          "health": "Prioritize comfortable shoes and good posture throughout the day."
+          "summary": "Steady patience pays off as things fall smoothly into place today. Give yourself credit for your quiet effort lately.",
+          "love": "Spend quality, distraction-free time with family or close friends.",
+          "career": "Outline a few realistic, simple goals for next week.",
+          "health": "Drop your shoulders and relax your jaw whenever you pause."
         },
         "hi": {
           "name": "मकर",
           "color": "भूरा",
-          "summary": "जैसे-जैसे आपका समय आगे बढ़ रहा है, व्यावहारिक कदम आपको लगातार तरक्की की ओर ले जाएंगे। आपने हाल ही में अपनी ज़िम्मेदारियां जितने धैर्य से संभाली हैं, उस पर गर्व करें।",
-          "love": "आपका भरोसेमंद होना और प्यार भरा व्यवहार दिखाता है कि आप सच में कितनी परवाह करते हैं।",
-          "career": "साफ सीमाएं तय करने से आपको समय पर काम खत्म करने में मदद मिलेगी।",
-          "health": "पूरे दिन आरामदायक जूते पहनने और सही तरीके से बैठने-खड़े होने का ध्यान रखें।"
+          "summary": "आपके धैर्य का फल आज मिलेगा और काम आसानी से बनते जाएंगे। हाल में की गई अपनी शांत मेहनत के लिए खुद की सराहना करें।",
+          "love": "परिवार या करीबी दोस्तों के साथ बिना किसी रुकावट के अच्छा समय बिताएं।",
+          "career": "अगले हफ्ते के लिए कुछ आसान और व्यावहारिक लक्ष्य तय करें।",
+          "health": "जब भी थोड़ा रुकें, अपने कंधों को ढीला छोड़ें और जबड़े को आराम दें।"
         },
         "bn": {
           "name": "মকর",
           "color": "বাদামি",
-          "summary": "আপনার অনুকূল সময় এগিয়ে আসার সাথে সাথে বাস্তবসম্মত পদক্ষেপগুলো স্থির অগ্রগতি নিয়ে আসবে। সাম্প্রতিক দায়িত্বগুলো আপনি যেভাবে ধৈর্যের সাথে সামলেছেন, তার জন্য গর্ববোধ করুন।",
-          "love": "নির্ভরযোগ্যতা এবং আন্তরিকতা বুঝিয়ে দেয় আপনি আসলে কতটা যত্নশীল।",
-          "career": "কাজের স্পষ্ট সীমারেখা ঠিক করে নিলে সময়মতো কাজ শেষ করতে সুবিধা হবে।",
-          "health": "সারাদিন আরামদায়ক জুতা পরা এবং শরীরের সঠিক ভঙ্গি বজায় রাখার দিকে গুরুত্ব দিন।"
+          "summary": "ধৈর্যের ফল আজ পাবেন, কারণ সবকিছু সুন্দরভাবে গুছিয়ে যাবে। সম্প্রতি আপনি নীরবে যে পরিশ্রম করেছেন তার জন্য নিজেকে বাহবা দিন।",
+          "love": "পরিবার বা ঘনিষ্ঠ বন্ধুদের সাথে কোনো ঝামেলা ছাড়াই সুন্দর সময় কাটান।",
+          "career": "আগামী সপ্তাহের জন্য কয়েকটি বাস্তবসম্মত ও সহজ লক্ষ্য ঠিক করে রাখুন।",
+          "health": "কাজের ফাঁকে যখনই বিরতি নেবেন, তখন কাঁধ ও চোয়াল আলগা করে শিথিল থাকুন।"
         },
         "or": {
           "name": "ମକର",
           "color": "ମାଟିଆ",
-          "summary": "ବ୍ୟାବହାରିକ ପଦକ୍ଷେପଗୁଡ଼ିକ ଆପଣଙ୍କ ସମୟ ଆସିବା ସହିତ କ୍ରମାଗତ ଅଗ୍ରଗତି ଆଣିବ। ସଦ୍ୟ ଦାୟିତ୍ୱଗୁଡ଼ିକୁ ଆପଣ ଯେପରି ଧୈର୍ଯ୍ୟର ସହିତ ସମ୍ଭାଳିଛନ୍ତି ସେଥିପାଇଁ ଗର୍ବ ଅନୁଭବ କରନ୍ତୁ।",
-          "love": "ନିର୍ଭରଯୋଗ୍ୟତା ଏବଂ ସ୍ନେହ ପ୍ରମାଣ କରେ ଯେ ଆପଣ ପ୍ରକୃତରେ କେତେ ଯତ୍ନ ନିଅନ୍ତି।",
-          "career": "ସ୍ପଷ୍ଟ ସୀମା ନିର୍ଦ୍ଧାରଣ କରିବା ଦ୍ୱାରା ଆପଣ ସମୟ ମଧ୍ୟରେ କାମ ଶେଷ କରିପାରିବେ।",
-          "health": "ଦିନସାରା ଆରାମଦାୟକ जुତୀ ଏବଂ ଭଲ ଭଙ୍ଗୀକୁ ପ୍ରାଥମିକତା ଦିଅନ୍ତୁ।"
+          "summary": "ସ୍ଥିର ଧୈର୍ଯ୍ୟର ଫଳ ମିଳିଥାଏ କାରଣ ଆଜି ଜିନିଷଗୁଡ଼ିକ ସହଜରେ ସ୍ଥାନ ପାଇଥାଏ। ସାମ୍ପ୍ରତିକ ଶାନ୍ତ ପ୍ରୟାସ ପାଇଁ ନିଜକୁ କ୍ରେଡିଟ୍ ଦିଅନ୍ତୁ।",
+          "love": "ପରିବାର କିମ୍ବା ଘନିଷ୍ଠ ବନ୍ଧୁମାନଙ୍କ ସହିତ ଗୁଣାତ୍ମକ, ବିନା ବାଧାରେ ସମୟ ବିତାନ୍ତୁ।",
+          "career": "ଆସନ୍ତା ସପ୍ତାହ ପାଇଁ କିଛିବାସ୍ତବବାଦୀ, ସରଳ ଲକ୍ଷ୍ୟ ସ୍ଥିର କରନ୍ତୁ।",
+          "health": "ଯେତେବେଳେ ଆପଣ ବିରତି ନିଅନ୍ତି, ଆପଣଙ୍କ କାନ୍ଧକୁ ଢ଼ିଲା କରନ୍ତୁ ଏବଂ ଜହ୍ନକୁ ଆରାମ ଦିଅନ୍ତୁ।"
         }
       }
     },
@@ -456,44 +456,44 @@
       "name": "Aquarius",
       "hindi": "कुंभ",
       "symbol": "Water Bearer",
-      "luckyColor": "Teal",
-      "luckyNumber": 7,
-      "summary": "Fresh ideas flow when you step slightly outside your usual routine. Connect with friends who appreciate your unique outlook.",
-      "love": "Give loved ones space to be themselves while staying supportive.",
-      "career": "Brainstorming with a trusted peer sparks a clever shortcut.",
-      "health": "Fresh air and light movement refresh your afternoon energy.",
+      "luckyColor": "White",
+      "luckyNumber": 5,
+      "summary": "Fresh thoughts flow easily when you allow yourself time to daydream. Connect with friends who appreciate your unique view.",
+      "love": "A friendly chat could turn wonderfully heartfelt and warm.",
+      "career": "Try a simple, fresh approach to an everyday routine.",
+      "health": "Unplug from phone notifications for an hour before bed.",
       "i18n": {
         "en": {
           "name": "Aquarius",
-          "color": "Teal",
-          "summary": "Fresh ideas flow when you step slightly outside your usual routine. Connect with friends who appreciate your unique outlook.",
-          "love": "Give loved ones space to be themselves while staying supportive.",
-          "career": "Brainstorming with a trusted peer sparks a clever shortcut.",
-          "health": "Fresh air and light movement refresh your afternoon energy."
+          "color": "White",
+          "summary": "Fresh thoughts flow easily when you allow yourself time to daydream. Connect with friends who appreciate your unique view.",
+          "love": "A friendly chat could turn wonderfully heartfelt and warm.",
+          "career": "Try a simple, fresh approach to an everyday routine.",
+          "health": "Unplug from phone notifications for an hour before bed."
         },
         "hi": {
           "name": "कुंभ",
-          "color": "नीला-हरा",
-          "summary": "जब आप अपनी रोज़मर्रा की आदत से थोड़ा हटकर कुछ करते हैं, तो नए विचार आते हैं। उन दोस्तों से जुड़ें जो आपके अनोखे नज़रिए की कद्र करते हैं।",
-          "love": "अपनों का साथ देते हुए उन्हें अपने हिसाब से रहने की आज़ादी भी दें।",
-          "career": "किसी भरोसेमंद साथी के साथ विचार-विमर्श करने से काम का कोई आसान और कारगर तरीका सूझ सकता है।",
-          "health": "ताज़ी हवा और हल्की चहलकदमी दोपहर में आपकी ऊर्जा को फिर से ताज़ा कर देगी।"
+          "color": "सफेद",
+          "summary": "जब आप खुद को खुलकर सोचने का समय देते हैं, तो नए विचार आसानी से आते हैं। उन दोस्तों से जुड़ें जो आपके अलग नजरिए की कद्र करते हैं।",
+          "love": "एक दोस्ताना बातचीत बेहद प्यारे और दिल को छू लेने वाले मोड़ पर पहुंच सकती है।",
+          "career": "रोजमर्रा के काम करने के लिए कोई आसान और नया तरीका अपनाएं।",
+          "health": "सोने से एक घंटे पहले फोन के नोटिफिकेशन से दूरी बना लें।"
         },
         "bn": {
           "name": "কুম্ভ",
-          "color": "নীলচে সবুজ",
-          "summary": "নিয়মিত রুটিনের একটু বাইরে পা বাড়ালেই মাথায় নতুন নতুন ধারণা আসবে। যে বন্ধুরা আপনার ভিন্ন দৃষ্টিভঙ্গির কদর করে, তাদের সাথে যোগাযোগ রাখুন।",
-          "love": "পাশে থেকে সমর্থন দেওয়ার পাশাপাশি প্রিয়জনদের নিজেদের মতো থাকার সুযোগ দিন।",
-          "career": "বিশ্বস্ত কোনো সহকর্মীর সাথে আলোচনা করলে কাজের চমৎকার ও সহজ কোনো উপায় বের হয়ে আসবে।",
-          "health": "মুক্ত বাতাস ও হালকা হাঁটাচলা বিকেলের দিকে আপনার শক্তি ফিরিয়ে আনবে।"
+          "color": "সাদা",
+          "summary": "নিজেকে একটু কল্পনার জগতে ডুব দেওয়ার সময় দিলে মাথায় সহজেই নতুন চিন্তা আসবে। আপনার ভিন্ন দৃষ্টিভঙ্গিকে যারা মূল্য দেয়, এমন বন্ধুদের সাথে যোগাযোগ করুন।",
+          "love": "বন্ধুত্বপূর্ণ একটি আড্ডা দারুণ আন্তরিক ও উষ্ণ হয়ে উঠতে পারে।",
+          "career": "প্রতিদিনের একঘেয়ে কাজে সহজ ও নতুন কোনো পদ্ধতি চেষ্টা করে দেখুন।",
+          "health": "ঘুমানোর এক ঘণ্টা আগে ফোনের নোটিফিকেশন থেকে দূরে থাকুন।"
         },
         "or": {
           "name": "କୁମ୍ଭ",
-          "color": "ଟିଲ୍ (ନୀଳ-ସବୁଜ)",
-          "summary": "ଯେତେବେଳେ ଆପଣ ନିଜର ସାଧାରଣ ରୁଟିନ୍‌ରୁ ବାହାରକୁ ଆସନ୍ତି, ସେତେବେଳେ ନୂତନ ଚିନ୍ତାଧାରା ଆସିଥାଏ। ଯେଉଁ ବନ୍ଧୁମାନେ ଆପଣଙ୍କର ସ୍ୱତନ୍ତ୍ର ଦୃଷ୍ଟିକୋଣକୁ ବୁଝନ୍ତି ସେମାନଙ୍କ ସହିତ ଯୋଗାଯୋଗ କରନ୍ତୁ।",
-          "love": "ପ୍ରିୟଜନମାନଙ୍କୁ ସମର୍ଥନ କରିବା ସହିତ ସେମାନଙ୍କୁ ନିଜ ଭାବରେ ବଞ୍ଚିବା ପାଇଁ ସ୍ଥାନ ଦିଅନ୍ତୁ।",
-          "career": "ଜଣେ ବିଶ୍ୱାସୀ ସହକର୍ମୀଙ୍କ ସହିତ ଆଲୋଚନା କରିବା ଦ୍ୱାରା ଏକ ଚତୁର ଉପାୟ ବାହାରିବ।",
-          "health": "ସତେଜ ପବନ ଏବଂ ହାଲୁକା ଚଳପ୍ରଚଳ ଆପଣଙ୍କ ଅପରାହ୍ନର ଶକ୍ତିକୁ ତାଜା କରିବ।"
+          "color": "ଧଳା",
+          "summary": "ଯେତେବେଳେ ଆପଣ ନିଜକୁ ଦିବାସ୍ୱପ୍ନ ଦେଖିବା ପାଇଁ ସମୟ ଦିଅନ୍ତି ସେତେବେଳେ ନୂତନ ଚିନ୍ତାଧାରାଗୁଡ଼ିକ ସହଜରେ ଆସେ। ଆପଣଙ୍କର ଅନନ୍ୟ ଦୃଷ୍ଟିକୋଣକୁ ପ୍ରଶଂସା କରୁଥିବା ବନ୍ଧୁମାନଙ୍କ ସହିତ ଜଡ଼ିତ ହୁଅନ୍ତୁ।",
+          "love": "ଏକ ବନ୍ଧୁତ୍ୱପୂର୍ଣ୍ଣ ଆଳାପ ଚମତ୍କାର ଭାବରେ ହୃଦୟସ୍ପର୍ଶୀ ଏବଂ ଉଷ୍ମ ହୋଇପାରେ।",
+          "career": "ପ୍ରତିଦିନର କାମ ପାଇଁ ଏକ ସରଳ, ନୂତନ ଉପାୟ ଚେଷ୍ଟା କରନ୍ତୁ।",
+          "health": "ଶୋଇବା ପୂର୍ବରୁ ଏକ ଘଣ୍ଟା ପାଇଁ ଫୋନ୍ ନୋଟିଫିକେସନ୍‌ଠାରୁ ଦୂରେଇ ରୁହନ୍ତୁ।"
         }
       }
     },
@@ -501,44 +501,44 @@
       "name": "Pisces",
       "hindi": "मीन",
       "symbol": "Fish",
-      "luckyColor": "Lavender",
-      "luckyNumber": 2,
-      "summary": "Gentle creativity and kindness guide your choices today. Protect your peace by saying no to unnecessary rush.",
-      "love": "Empathy helps you understand a partner's unspoken mood.",
-      "career": "Trust your artistic sense when polishing a presentation or note.",
-      "health": "Listen to your body and turn in a little earlier tonight.",
+      "luckyColor": "Teal",
+      "luckyNumber": 3,
+      "summary": "Kindness and creativity guide your steps gently today. Follow a peaceful rhythm and soak in the seasonal warmth.",
+      "love": "Offer a comforting hug or a thoughtful word to someone nearby.",
+      "career": "Trust your intuition when choosing what to finish first.",
+      "health": "Listen to soft, calming music as you prepare for sleep.",
       "i18n": {
         "en": {
           "name": "Pisces",
-          "color": "Lavender",
-          "summary": "Gentle creativity and kindness guide your choices today. Protect your peace by saying no to unnecessary rush.",
-          "love": "Empathy helps you understand a partner's unspoken mood.",
-          "career": "Trust your artistic sense when polishing a presentation or note.",
-          "health": "Listen to your body and turn in a little earlier tonight."
+          "color": "Teal",
+          "summary": "Kindness and creativity guide your steps gently today. Follow a peaceful rhythm and soak in the seasonal warmth.",
+          "love": "Offer a comforting hug or a thoughtful word to someone nearby.",
+          "career": "Trust your intuition when choosing what to finish first.",
+          "health": "Listen to soft, calming music as you prepare for sleep."
         },
         "hi": {
           "name": "मीन",
-          "color": "हल्का बैंगनी",
-          "summary": "आज आपकी रचनात्मकता और दयालु स्वभाव आपके फैसलों को सही दिशा देंगे। बेवजह की भागदौड़ को ना कहकर अपने मन की शांति बचाएं।",
-          "love": "सहानुभूति और संवेदनशीलता से आप अपने साथी के अनकहे भावों को भी समझ पाएंगे।",
-          "career": "किसी प्रेजेंटेशन या नोट को बेहतर बनाते समय अपनी कलात्मक समझ पर भरोसा रखें।",
-          "health": "अपने शरीर की सुनें और आज रात थोड़ा जल्दी सो जाएं।"
+          "color": "नीला-हरा",
+          "summary": "दयालुता और रचनात्मकता आज आपको सही राह दिखाएगी। शांत रफ्तार के साथ आगे बढ़ें और मौसम की गर्माहट का आनंद लें।",
+          "love": "आसपास मौजूद किसी व्यक्ति को प्यार से गले लगाएं या कोई अच्छी बात कहें।",
+          "career": "पहले कौन सा काम पूरा करना है, यह चुनते समय अपने मन की बात पर भरोसा करें।",
+          "health": "सोने की तैयारी करते समय धीमा और सुकून देने वाला संगीत सुनें।"
         },
         "bn": {
           "name": "মীন",
-          "color": "হালকা বেগুনি",
-          "summary": "কোমল সৃজনশীলতা এবং দয়া আজ আপনার সিদ্ধান্তগুলোকে পথ দেখাবে। অপ্রয়োজনীয় তাড়াহুড়োকে না বলে নিজের মনের শান্তি বজায় রাখুন।",
-          "love": "সহানুভূতিশীল মন আপনাকে সঙ্গীর না বলা মনের কথা বুঝতে সাহায্য করবে।",
-          "career": "কোনো প্রেজেন্টেশন বা নোট গুছিয়ে তোলার সময় আপনার নিজের শৈল্পিক বোধের ওপর আস্থা রাখুন।",
-          "health": "শরীরের সংকেত বুঝুন এবং আজ রাতে একটু তাড়াতাড়ি ঘুমিয়ে পড়ুন।"
+          "color": "নীলাভ সবুজ",
+          "summary": "দয়া ও সৃজনশীলতা আজ আপনার প্রতিটি পদক্ষেপকে সুন্দরভাবে পথ দেখাবে। শান্ত ছন্দে চলুন এবং মৌসুমের উষ্ণ আমেজ উপভোগ করুন।",
+          "love": "কাছের কাউকে সান্ত্বনার আলিঙ্গন দিন অথবা মন ভালো করা কিছু কথা বলুন।",
+          "career": "কোন কাজটি আগে শেষ করবেন তা ঠিক করার সময় নিজের মনের অনুভূতির ওপর ভরসা রাখুন।",
+          "health": "ঘুমানোর প্রস্তুতি নেওয়ার সময় মৃদু ও প্রশান্তিদায়ক গান শুনুন।"
         },
         "or": {
           "name": "ମୀନ",
-          "color": "ଲାଭେଣ୍ଡର (ଫିକା ବାଇଗଣୀ)",
-          "summary": "ମୃଦୁ ସୃଜନଶୀଳତା ଏବଂ ଦୟାଭାବ ଆଜି ଆପଣଙ୍କ ନିଷ୍ପତ୍ତିକୁ ମାର୍ଗଦର୍ଶନ କରିବ। ଅନାବଶ୍ୟକ ଜରୁରୀକାଳୀନ ପରିସ୍ଥିତିକୁ ନା କହି ନିଜର ଶାନ୍ତି ବଜାୟ ରଖନ୍ତୁ।",
-          "love": "ସହାନୁଭୂତି ଆପଣଙ୍କ ସାଥୀଙ୍କ ଅକଥିତ ମନକୁ ବୁଝିବାରେ ସାହାଯ୍ୟ କରିବ।",
-          "career": "କୌଣସି ପ୍ରସ୍ତୁତି କିମ୍ବା ନୋଟ୍ ପ୍ରସ୍ତୁତ କରିବା ସମୟରେ ଆପଣଙ୍କର କଳାତ୍ମକ ଭାବନାକୁ ବିଶ୍ୱାସ କରନ୍ତୁ।",
-          "health": "ନିଜ ଶରୀର କଥା ଶୁଣନ୍ତୁ ଏବଂ ଆଜି ରାତିରେ ଟିକେ ଜଲଦି ଶୋଇବାକୁ ଯାଆନ୍ତୁ।"
+          "color": "ଟିଲ୍ (ନୀଳ-ସବୁଜ)",
+          "summary": "ଦୟା ଏବଂ ସୃଜନଶୀଳତା ଆଜି ଆପଣଙ୍କ ପାଦକୁ ନମ୍ର ଭାବରେ ମାର୍ଗଦର୍ଶନ କରେ। ଏକ ଶାନ୍ତ ତାଳ ଅନୁସରଣ କରନ୍ତୁ ଏବଂଡ଼ ଋତୁକାଳୀନ ଉଷ୍ମତାକୁ ଗ୍ରହଣ କରନ୍ତୁ।",
+          "love": "ନିକଟରେ ଥିବା କାହାକୁ ଏକ ଆଶ୍ୱାସନାଦାୟକ ଆଲିଙ୍ଗନ କିମ୍ବା ଚିନ୍ତାଶୀଳ ଶବ୍ଦ ଅଫର୍ କରନ୍ତୁ।",
+          "career": "ପ୍ରଥମେ କେଉଁଟି ଶେଷ କରିବେ ତାହା ଚୟନ କରିବାବେଳେ ଆପଣଙ୍କ ଅନ୍ତର୍ଜ୍ଞାନ ଉପରେ ବିଶ୍ୱାସ କରନ୍ତୁ।",
+          "health": "ଶୋଇବା ପାଇଁ ପ୍ରସ୍ତୁତ ହେବା ସମୟରେ ନରମ, ଶାନ୍ତ ସଙ୍ଗୀତ ଶୁଣନ୍ତୁ।"
         }
       }
     }
